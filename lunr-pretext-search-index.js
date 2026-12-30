@@ -520,7 +520,16 @@ var ptx_lunr_docs = [
   "type": "Section",
   "number": "9.2",
   "title": "Walks, Paths and Diameter",
-  "body": " Walks, Paths and Diameter  Text of section.  "
+  "body": " Walks, Paths and Diameter  The Erdős and Bacon number problems involve the notion of graph distance which we define now formally.    Let be a graph. For and , a walk from to or a -walk is an ordered sequence of vertices: where is adjacent to for every .  The number is called the length of this -walk.    While any two consecutive vertices in the walk are distinct as they are the endpoints of an edge, note all the vertices do not need to be distinct.  "
+},
+{
+  "id": "sec-9-2-WalksPathDiam-3",
+  "level": "2",
+  "url": "sec-9-2-WalksPathDiam.html#sec-9-2-WalksPathDiam-3",
+  "type": "Definition",
+  "number": "9.2.1",
+  "title": "",
+  "body": "  Let be a graph. For and , a walk from to or a -walk is an ordered sequence of vertices: where is adjacent to for every .  The number is called the length of this -walk.   "
 },
 {
   "id": "sec-9-3-Bipartite",
