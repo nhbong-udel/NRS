@@ -3,6 +3,34 @@
 <section xml:id="sec-9-2-WalksPathDiam" xmlns:xi="http://www.w3.org/2001/XInclude">
   <title>Walks, Paths and Diameter</title>
 
-  <p> Text of section. </p>
+   <p>
+    The Erdős and Bacon number problems involve the notion of graph distance
+    which we define now formally.
+  </p>
+
+  <definition>
+    <statement>
+      <p>
+        Let <m>G=(V,E)</m> be a graph. For <m>x,y\in V</m> and
+        <m>k\in \N\cup\{0\}</m>, a walk from <m>x</m> to <m>y</m> or a
+        <m>(x,y)</m>-walk is an ordered sequence of vertices:
+        <md>
+          (x=x_{0},x_{1},\ldots,x_{k-1},x_{k}=y),
+        </md>
+        where <m>x_{j}</m> is adjacent to <m>x_{j+1}</m> for every
+        <m>j\in \{0,1,\ldots,k-1\}</m>.
+      </p>
+
+      <p>
+        The number <m>k</m> is called the length of this <m>(x,y)</m>-walk.
+      </p>
+    </statement>
+  </definition>
+
+  <p>
+    While any two consecutive vertices in the walk <m>x_{0},\ldots,x_{k}</m> are
+    distinct as they are the endpoints of an edge, note all the vertices
+    <m>x_{0},\ldots,x_{k}</m> do not need to be distinct.
+  </p>
 
 </section>
