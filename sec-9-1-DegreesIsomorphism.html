@@ -435,7 +435,1038 @@ N(x_{5})&amp;=\{x_{1},x_{4}\}.
 </article></details>
 <div class="para" id="sec-9-1-DegreesIsomorphism-15">INSERT FIGURE 9.6: The paths on 1, 2, 3, 4, or 5 vertices<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-15" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
 </div>
-<div class="autopermalink" aria-hidden="true" data-description="Section 9.1: Degrees, Isomorphism"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism" title="Copy heading and permalink for Section 9.1: Degrees, Isomorphism" aria-label="Copy heading and permalink for Section 9.1: Degrees, Isomorphism">🔗</a></div>
+<div class="para" id="sec-9-1-DegreesIsomorphism-16">INSERT FIGURE 9.7: A small network of university courses<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-16" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="sec-9-1-DegreesIsomorphism-17" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">9.1.9</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Another example of network.</span>
+</h2></summary>
+<article class="example example-like knowl__content">
+<div class="para" id="sec-9-1-DegreesIsomorphism-17-2-1">Figure ?? shows another small network. The nodes <span class="process-math">\(c_{1},c_{2},c_{3},c_{4},c_{5},c_{6},c_{7},c_{8}\)</span> correspond to some university courses and for any distinct <span class="process-math">\(i,j\in [8]\text{,}\)</span> we draw an edge between <span class="process-math">\(c_{i}\)</span> and <span class="process-math">\(c_{j}\)</span> if there is at least one student taking the courses <span class="process-math">\(c_{i}\)</span> and <span class="process-math">\(c_{j}\text{.}\)</span> For example, there is at least one student in both <span class="process-math">\(c_{2}\)</span> and <span class="process-math">\(c_{4}\)</span> while <span class="process-math">\(c_{1}\)</span> and <span class="process-math">\(c_{5}\)</span> do not share any students. Assume that we want to schedule final exams for these courses. If there is a student taking the courses <span class="process-math">\(c_{i}\)</span> and <span class="process-math">\(c_{j}\text{,}\)</span> then the final exams for these courses cannot have the same time slot. For example, <span class="process-math">\(c_{1}\)</span> and <span class="process-math">\(c_{2}\)</span> cannot be scheduled at the same time while <span class="process-math">\(c_{1}\)</span> and <span class="process-math">\(c_{4}\)</span> may be scheduled in the same time slot.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-17-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="sec-9-1-DegreesIsomorphism-17-2-2">What is the minimum number of exam slots that we can use for the courses in Figure?? ? We will answer this question in Section "COLORING".<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-17-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="sec-9-1-DegreesIsomorphism-17-2-3">To start with this question, we observe that <span class="process-math">\(c_{1}\)</span> and <span class="process-math">\(c_{2}\)</span> cannot be scheduled in the same slot. Also, the same is true for <span class="process-math">\(c_{1}\)</span> and <span class="process-math">\(c_{3}\)</span> as well as for <span class="process-math">\(c_{2}\)</span> and <span class="process-math">\(c_{3}\text{.}\)</span> Therefore, we need at least three distinct time slots to schedule these exams.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-17-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 9.1.9: Another example of network"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-17" title="Copy heading and permalink for Example 9.1.9: Another example of network" aria-label="Copy heading and permalink for Example 9.1.9: Another example of network">🔗</a></div>
+</article></details>
+<article class="definition definition-like" id="sec-9-1-DegreesIsomorphism-18"><h2 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">9.1.10</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2>
+<div class="para logical" id="sec-9-1-DegreesIsomorphism-18-1-1">
+<div class="para">Let <span class="process-math">\(G=(V,E)\)</span> and <span class="process-math">\(H=(W,F)\)</span> be two graphs. We say that the graphs <span class="process-math">\(G\)</span> and <span class="process-math">\(H\)</span> are isomorphic if there is a bijective function <span class="process-math">\(f:V\rightarrow W\)</span> such that</div>
+<div class="displaymath process-math" id="sec-9-1-DegreesIsomorphism-18-1-1-6">
+\begin{equation*}
+\{x,y\}\in E \Leftrightarrow \{f(x),f(y)\}\in F.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-18-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 9.1.10"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-18" title="Copy heading and permalink for Definition 9.1.10" aria-label="Copy heading and permalink for Definition 9.1.10">🔗</a></div>
+</article>
+<div class="para" id="sec-9-1-DegreesIsomorphism-19">Informally, a graph isomorphism from <span class="process-math">\(G=(V,E)\)</span> to <span class="process-math">\(H=(W,F)\)</span> is a <em class="emphasis">relabeling</em> of the vertices of <span class="process-math">\(G\)</span> that preserves edges and non-edges.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-19" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="sec-9-1-DegreesIsomorphism-20" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">9.1.11</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2></summary>
+<article class="example example-like knowl__content">
+<div class="para" id="sec-9-1-DegreesIsomorphism-20-1-1">The two graphs in Figure ?? are isomorphic. The reader is invited to determine (with proof) a bijection between their vertex sets that preserves adjacency and non-adjacency.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-20-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 9.1.11"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-20" title="Copy heading and permalink for Example 9.1.11" aria-label="Copy heading and permalink for Example 9.1.11">🔗</a></div>
+</article></details>
+<div class="para" id="sec-9-1-DegreesIsomorphism-21">Insert FIGURE 9.8: Two isomorphic graphs<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-21" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="sec-9-1-DegreesIsomorphism-22" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">9.1.12</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="sec-9-1-DegreesIsomorphism-22-1-1">
+<div class="para">The graph <span class="process-math">\(G=(\{c_{1},c_{2},c_{3},c_{4},c_{5},c_{6},c_{7},c_{8}\},E)\)</span> in Figure ??  is isomorphic to the graph <span class="process-math">\(H=(\{y_{1},y_{2},y_{3},y_{4},y_{5},y_{6},y_{7},y_{8}\},F)\)</span> in Figure ??. To see this, define the function <span class="process-math">\(g:V\rightarrow W, g(c_{j})=y_{j}\text{,}\)</span> for <span class="process-math">\(j\in [8]\text{.}\)</span> This function is a bijection and satisfies the condition that</div>
+<div class="displaymath process-math" id="sec-9-1-DegreesIsomorphism-22-1-1-5">
+\begin{equation*}
+\{c_{j},c_{k}\}\in E \text{ if and only if }\{g(c_{j}),g(c_{k})\}=\{y_{j},y_{k}\}\in F.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-22-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 9.1.12"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-22" title="Copy heading and permalink for Example 9.1.12" aria-label="Copy heading and permalink for Example 9.1.12">🔗</a></div>
+</article></details>
+<details id="sec-9-1-DegreesIsomorphism-23" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">9.1.13</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2></summary>
+<article class="example example-like knowl__content">
+<div class="para" id="sec-9-1-DegreesIsomorphism-23-1-1">Figure ??  and Figure ??  are the geometric representations of the same graph. In this situation, the drawings in Figure ?? and Figure ??  are more concise than the combinatorial description above. In other situations, when the number of vertices and edges is large, it may be difficult to deduce any information from such drawings, and one has to use the combinatorial definition of the graph to determine its properties.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-23-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 9.1.13"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-23" title="Copy heading and permalink for Example 9.1.13" aria-label="Copy heading and permalink for Example 9.1.13">🔗</a></div>
+</article></details>
+<div class="para" id="sec-9-1-DegreesIsomorphism-24">Insert FIGURE 9.9<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-24" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-9-1-DegreesIsomorphism-25">At the first glance, the graph/network in Figures ?? and ?? seems to be a geometric object, but what matters in these figures are the vertices/nodes (or points) and the edges (the segments/curves connecting pairs of vertices), not the size of the dots or the length of the segments or curves joining them.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-25" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="sec-9-1-DegreesIsomorphism-26">
+<div class="para">As before, the information in Figure ??can be also expressed by writing down for each person/vertex <span class="process-math">\(y_{i}\text{,}\)</span> the set of people <span class="process-math">\(N(y_{i})\)</span> that <span class="process-math">\(y_{i}\)</span> knows or the vertices that are adjacent to <span class="process-math">\(y_{i}\text{:}\)</span>
+</div>
+<div class="displaymath process-math" id="sec-9-1-DegreesIsomorphism-26-5">
+\begin{align*}
+N(y_{1})&amp;=\{y_{2},y_{3},y_{6}\},\\
+N(y_{2})&amp;=\{y_{1},y_{3},y_{4}\},\\
+N(y_{3})&amp;=\{y_{1},y_{2},y_{4},y_{6}\},\\
+N(y_{4})&amp;=\{y_{2},y_{3},y_{6},y_{8}\},\\
+N(y_{5})&amp;=\{y_{6},y_{7}\},\\
+N(y_{6})&amp;=\{y_{1},y_{3},y_{4},y_{5},y_{7}\},\\
+N(y_{7})&amp;=\{y_{5},y_{6}\},\\
+N(y_{8})&amp;=\{y_{4}\}.
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-26" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="sec-9-1-DegreesIsomorphism-27">
+<div class="para">Another way to represent a graph <span class="process-math">\(G=(V,E)\)</span> is using a two-dimensional array or matrix <span class="process-math">\(M\)</span> whose rows correspond to the vertices and whose columns are labeled by the edges in <span class="process-math">\(E\text{,}\)</span> where the entry <span class="process-math">\((x,e)\)</span> is defined as</div>
+<div class="displaymath process-math" id="sec-9-1-DegreesIsomorphism-27-5">
+\begin{equation}
+M(x,e)=\begin{cases}1 &amp; \text{ if } x\in e,\\ 0 &amp; \text{ otherwise.}\end{cases}\tag{9.1.3}
+\end{equation}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-27" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="sec-9-1-DegreesIsomorphism-28" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">9.1.14</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="sec-9-1-DegreesIsomorphism-28-1-1">
+<div class="para">We write the matrix <span class="process-math">\(M\)</span> corresponding to Figure ?? below. The rows of <span class="process-math">\(M\)</span> correspond to the vertices of the graph and are listed in the order <span class="process-math">\(y_{1}, y_{2}, y_{3}, y_{4}, y_{5}, y_{6}, y_{7}, y_{8}\text{.}\)</span> The columns of <span class="process-math">\(M\)</span> are labeled after the edges of the graph and are in lexicographic order:</div>
+<div class="displaymath process-math" id="sec-9-1-DegreesIsomorphism-28-1-1-5">
+\begin{equation*}
+y_{1}y_{2}, y_{1}y_{3}, y_{1}y_{6}, y_{2}y_{3}, y_{2}y_{4}, y_{3}y_{4}, y_{3}y_{6}, y_{4}y_{6}, y_{4}y_{8}, y_{5}y_{6}, y_{5}y_{7}, y_{6}y_{7}.
+\end{equation*}
+</div>
+<div class="displaymath process-math" id="sec-9-1-DegreesIsomorphism-28-1-1-6">
+\begin{equation}
+M=\begin{bmatrix}1 &amp; 1 &amp; 1 &amp; 0 &amp; 0 &amp; 0 &amp; 0 &amp; 0 &amp; 0 &amp; 0 &amp; 0 &amp; 0 \\ 1 &amp; 0 &amp; 0 &amp; 1 &amp; 1 &amp; 0 &amp; 0 &amp; 0 &amp; 0 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; 1 &amp; 0 &amp; 1 &amp; 0 &amp; 1 &amp; 1 &amp; 0 &amp; 0 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; 0 &amp; 1 &amp; 1 &amp; 0 &amp; 1 &amp; 1 &amp; 0 &amp; 0 &amp; 0\end{bmatrix}.\tag{9.1.4}
+\end{equation}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-28-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 9.1.14"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-28" title="Copy heading and permalink for Example 9.1.14" aria-label="Copy heading and permalink for Example 9.1.14">🔗</a></div>
+</article></details>
+<div class="para" id="sec-9-1-DegreesIsomorphism-29">For a given row/vertex <span class="process-math">\(y_{i}, i\in \{1,\ldots,8\}\text{,}\)</span> the number of ones in that row equals the number of edges that contain <span class="process-math">\(y_{i}\text{,}\)</span> also called the degree of the vertex of <span class="process-math">\(y_{i}\)</span> and denoted by <span class="process-math">\(d(y_{i})\text{.}\)</span> In the table below, we calculate the number of neighbors of each vertex of the graph in Figure ??.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-29" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-9-1-DegreesIsomorphism-30">CHECK WHAT IS HERE<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-30" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-9-1-DegreesIsomorphism-31">If we add the numbers in the table above, we get <span class="process-math">\(3+3+4+4+2+5+2+1=24\text{.}\)</span> Note that the number of edges of the graph in Figure ??.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-31" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="definition definition-like" id="sec-9-1-DegreesIsomorphism-32"><h2 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">9.1.15</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2>
+<div class="para" id="sec-9-1-DegreesIsomorphism-32-1-1">Let <span class="process-math">\(G=(V,E)\)</span> be a graph. For a vertex <span class="process-math">\(x\in V\text{,}\)</span> the degree, denoted by <span class="process-math">\(d_{G}(x)\)</span> or <span class="process-math">\(d(x)\text{,}\)</span> of <span class="process-math">\(x\)</span> is defined as the number of edges that contain <span class="process-math">\(x\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-32-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 9.1.15"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-32" title="Copy heading and permalink for Definition 9.1.15" aria-label="Copy heading and permalink for Definition 9.1.15">🔗</a></div>
+</article>
+<article class="proposition theorem-like" id="prop-handshake_lemma"><h2 class="heading">
+<span class="type">Proposition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">9.1.16</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Handshaking Lemma.</span>
+</h2>
+<div class="para logical" id="prop-handshake_lemma-2-1">
+<div class="para">If <span class="process-math">\(G=(V,E)\)</span> is a graph, then</div>
+<div class="displaymath process-math" id="prop-handshake_lemma-2-1-2">
+\begin{equation}
+\sum_{x\in V}d(x)=2|E|.\tag{9.1.5}
+\end{equation}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prop-handshake_lemma-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proposition 9.1.16: Handshaking Lemma"><a tabindex="-1" href="#prop-handshake_lemma" title="Copy heading and permalink for Proposition 9.1.16: Handshaking Lemma" aria-label="Copy heading and permalink for Proposition 9.1.16: Handshaking Lemma">🔗</a></div>
+</article>
+<details id="sec-9-1-DegreesIsomorphism-34" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h2 class="heading"><span class="type">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2></summary>
+<article class="hiddenproof knowl__content">
+<div class="para" id="sec-9-1-DegreesIsomorphism-34-1">The proof of this result has been mentioned already in some of our examples. We give a proof via the vertex-edge incidence matrix <span class="process-math">\(M\)</span> introduced earlier. The rows of <span class="process-math">\(M\)</span> correspond to the vertices of <span class="process-math">\(G\)</span> and the columns of <span class="process-math">\(M\)</span> are labeled after the edges of <span class="process-math">\(G\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-34-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="sec-9-1-DegreesIsomorphism-34-2">
+<div class="para">For each vertex <span class="process-math">\(x\)</span> of <span class="process-math">\(G\text{,}\)</span> <span class="process-math">\(M(x,e)=1\)</span> if <span class="process-math">\(e\)</span> is an edge containing <span class="process-math">\(x\)</span> and <span class="process-math">\(M(x,e)=0\)</span> if <span class="process-math">\(e\)</span> is an edge not containing <span class="process-math">\(x\text{.}\)</span> The <span class="process-math">\(x\)</span>-th row will contain <span class="process-math">\(d(x)\)</span> entries equal to one and the rest of its entries will be zero. Hence, the sum of the entries of the row of <span class="process-math">\(x\)</span> in <span class="process-math">\(M\)</span> equals <span class="process-math">\(d(x)\text{.}\)</span> Adding up the row sums of the matrix <span class="process-math">\(M\text{,}\)</span> we obtain that the sum of all the entries of <span class="process-math">\(M\)</span> is</div>
+<div class="displaymath process-math" id="sec-9-1-DegreesIsomorphism-34-2-16">
+\begin{equation*}
+\sum_{x\in V}d(x).
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-34-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="sec-9-1-DegreesIsomorphism-34-3">
+<div class="para">On the other hand, for each column <span class="process-math">\(e\)</span> of <span class="process-math">\(G\text{,}\)</span> there are exactly two entries equal to one (the ones corresponding to the endpoints of <span class="process-math">\(e\)</span>) while the other entries equal zero. Hence, the sum of the entries of <span class="process-math">\(G\)</span> equals</div>
+<div class="displaymath process-math" id="sec-9-1-DegreesIsomorphism-34-3-5">
+\begin{equation*}
+\sum_{e\in E}2=2|E|.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-34-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="sec-9-1-DegreesIsomorphism-34-4">
+<div class="para">Therefore, the sum of the entries of <span class="process-math">\(M\)</span> equals</div>
+<div class="displaymath process-math" id="sec-9-1-DegreesIsomorphism-34-4-2">
+\begin{equation*}
+\sum_{x\in V}d(x)=2|E|.
+\end{equation*}
+</div>
+<div class="para">This finishes our proof.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-34-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 9.1.1"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-34" title="Copy heading and permalink for Proof 9.1.1" aria-label="Copy heading and permalink for Proof 9.1.1">🔗</a></div>
+</article></details>
+<article class="corollary theorem-like" id="cor-sum_degrees_even"><h2 class="heading">
+<span class="type">Corollary</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">9.1.17</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2>
+<div class="para" id="cor-sum_degrees_even-1-1">If <span class="process-math">\(G\)</span> is a finite graph, then the sum of its degrees is an even non-negative integer.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#cor-sum_degrees_even-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Corollary 9.1.17"><a tabindex="-1" href="#cor-sum_degrees_even" title="Copy heading and permalink for Corollary 9.1.17" aria-label="Copy heading and permalink for Corollary 9.1.17">🔗</a></div>
+</article>
+<div class="para" id="sec-9-1-DegreesIsomorphism-36">Isomorphic graphs share many properties.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-36" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="proposition theorem-like" id="sec-9-1-DegreesIsomorphism-37"><h2 class="heading">
+<span class="type">Proposition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">9.1.18</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2>
+<div class="para logical" id="sec-9-1-DegreesIsomorphism-37-1-1">
+<div class="para">Let <span class="process-math">\(G=(V,E)\)</span> and <span class="process-math">\(H=(W,F)\)</span> be two graphs. If <span class="process-math">\(f:V\rightarrow W\)</span> is an isomorphism from <span class="process-math">\(G\)</span> to <span class="process-math">\(H\text{,}\)</span> then</div>
+<ol class="decimal" id="sec-9-1-DegreesIsomorphism-37-1-1-6">
+<li id="sec-9-1-DegreesIsomorphism-37-1-1-6-1">
+<div class="para" id="sec-9-1-DegreesIsomorphism-37-1-1-6-1-1">
+<span class="process-math">\(G\)</span> and <span class="process-math">\(H\)</span> have the same number of vertices,<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-37-1-1-6-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-37-1-1-6-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li id="sec-9-1-DegreesIsomorphism-37-1-1-6-2">
+<div class="para" id="sec-9-1-DegreesIsomorphism-37-1-1-6-2-1">
+<span class="process-math">\(G\)</span> and <span class="process-math">\(H\)</span> have the same degree sequences,<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-37-1-1-6-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-37-1-1-6-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+<li id="sec-9-1-DegreesIsomorphism-37-1-1-6-3">
+<div class="para" id="sec-9-1-DegreesIsomorphism-37-1-1-6-3-1">
+<span class="process-math">\(G\)</span> and <span class="process-math">\(H\)</span> have the same number of edges.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-37-1-1-6-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 3"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-37-1-1-6-3" title="Copy heading and permalink for Item 3" aria-label="Copy heading and permalink for Item 3">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-37-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proposition 9.1.18"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-37" title="Copy heading and permalink for Proposition 9.1.18" aria-label="Copy heading and permalink for Proposition 9.1.18">🔗</a></div>
+</article>
+<details id="sec-9-1-DegreesIsomorphism-38" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h2 class="heading"><span class="type">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2></summary>
+<article class="hiddenproof knowl__content">
+<div class="para logical" id="sec-9-1-DegreesIsomorphism-38-1">
+<ol class="decimal" id="sec-9-1-DegreesIsomorphism-38-1-1">
+<li id="sec-9-1-DegreesIsomorphism-38-1-1-1">
+<div class="para" id="sec-9-1-DegreesIsomorphism-38-1-1-1-1">Because <span class="process-math">\(f:V\rightarrow W\)</span> is an isomorphism, it means that <span class="process-math">\(f\)</span> is a bijection and therefore, <span class="process-math">\(|V|=|W|\text{.}\)</span> This means that <span class="process-math">\(G\)</span> and <span class="process-math">\(H\)</span> have the same number of vertices.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-38-1-1-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-38-1-1-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li id="sec-9-1-DegreesIsomorphism-38-1-1-2">
+<div class="para" id="sec-9-1-DegreesIsomorphism-38-1-1-2-1">Let <span class="process-math">\(a\in V\text{.}\)</span> We prove that the degree of <span class="process-math">\(a\)</span> in <span class="process-math">\(G\)</span> equals the degree of <span class="process-math">\(f(a)\)</span> in <span class="process-math">\(W\text{.}\)</span> Assume that the neighbors of <span class="process-math">\(a\)</span> in <span class="process-math">\(G\)</span> are <span class="process-math">\(\{a_{1},\ldots,a_{k}\}\text{,}\)</span> where <span class="process-math">\(k=d_{G}(a)\text{.}\)</span> Let <span class="process-math">\(i\in [k]\text{.}\)</span> Because <span class="process-math">\(a\)</span> and <span class="process-math">\(a_{i}\)</span> are adjacent in <span class="process-math">\(G\text{,}\)</span> <span class="process-math">\(f(a)\)</span> and <span class="process-math">\(f(a_{i})\)</span> are adjacent in <span class="process-math">\(H\text{.}\)</span> Also, because <span class="process-math">\(f:V\rightarrow W\)</span> is a bijection and <span class="process-math">\(a_{1},\ldots,a_{k}\)</span> are distinct elements of <span class="process-math">\(V\text{,}\)</span> <span class="process-math">\(f(a_{1}),\ldots,f(a_{k})\)</span> are distinct elements of <span class="process-math">\(W\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-38-1-1-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-9-1-DegreesIsomorphism-38-1-1-2-2">We claim that the only neighbors of <span class="process-math">\(f(a)\)</span> are <span class="process-math">\(f(a_{1}),\ldots,f(a_{k})\text{.}\)</span> Assume that <span class="process-math">\(f(a)\)</span> has another neighbor <span class="process-math">\(b'\notin \{f(a_{1}),\ldots,f(a_{k})\}\text{.}\)</span> Denote <span class="process-math">\(a'=f^{-1}(b')\text{.}\)</span> If <span class="process-math">\(a\)</span> and <span class="process-math">\(a'\)</span> were not adjacent, then <span class="process-math">\(f(a)\)</span> and <span class="process-math">\(f(a')=b\)</span> would be not adjacent, contradiction. Thus, <span class="process-math">\(a'=f^{-1}(b')\)</span> is a neighbor of <span class="process-math">\(a\text{.}\)</span> Also, because <span class="process-math">\(b'\notin \{f(a_{1}),\ldots,f(a_{k})\}\text{,}\)</span> we must have that <span class="process-math">\(a'=f^{-1}(b')\notin \{a_{1},\ldots,a_{k}\}\text{.}\)</span> Therefore, <span class="process-math">\(a'\)</span> is a neighbor of <span class="process-math">\(a\)</span> different from <span class="process-math">\(a_{1},\ldots,a_{k}\text{,}\)</span> contradiction with the definition of <span class="process-math">\(a_{1},\ldots,a_{k}\text{.}\)</span> Hence, the neighbors of <span class="process-math">\(f(a)\)</span> in <span class="process-math">\(H\)</span> are <span class="process-math">\(f(a_{1}),\ldots,f(a_{k})\text{.}\)</span> This proves that <span class="process-math">\(d_{H}(f(a))=k=d_{G}(a)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-38-1-1-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-38-1-1-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+<li id="sec-9-1-DegreesIsomorphism-38-1-1-3">
+<div class="para" id="sec-9-1-DegreesIsomorphism-38-1-1-3-1">Let <span class="process-math">\(n=|V|=|W|\)</span> and assume that <span class="process-math">\(V=\{x_{1},\ldots,x_{n}\}\)</span> and <span class="process-math">\(W=\{y_{1},\ldots,y_{n}\}\text{,}\)</span> where <span class="process-math">\(y_{i}=f(x_{i})\)</span> for each <span class="process-math">\(i\in [n]\text{.}\)</span> From the previous part of the proof, we know that for each <span class="process-math">\(i\in [n], d_{G}(x_{i})=d_{H}(y_{i})\text{.}\)</span> This shows that the graphs <span class="process-math">\(G\)</span> and <span class="process-math">\(H\)</span> have the same degree sequence.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-38-1-1-3-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 3"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-38-1-1-3" title="Copy heading and permalink for Item 3" aria-label="Copy heading and permalink for Item 3">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-38-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 9.1.2"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-38" title="Copy heading and permalink for Proof 9.1.2" aria-label="Copy heading and permalink for Proof 9.1.2">🔗</a></div>
+</article></details>
+<div class="para" id="sec-9-1-DegreesIsomorphism-39">Note that having the same number of vertices, the same number of edges and the same degree sequence are necessary conditions for two graphs to be isomorphic, but they are not sufficient.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-39" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="sec-9-1-DegreesIsomorphism-40" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">9.1.19</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="sec-9-1-DegreesIsomorphism-40-1-1">
+<div class="para">Consider the two graphs on <span class="process-math">\(6\)</span> vertices in the figure below. The graph on the left is the cycle <span class="process-math">\(C_{6}\)</span> with vertex set <span class="process-math">\(\{0,1,2,3,4,5\}\text{,}\)</span> where <span class="process-math">\(x\sim y\)</span> if and only if <span class="process-math">\(x-y\equiv 1 \text{or}-1 \pmod{6}\text{.}\)</span> The graph <span class="process-math">\(H\)</span> on the right consists of two disjoint copies of the cycle or complete graph on <span class="process-math">\(3\)</span> vertices. Its vertex set is <span class="process-math">\(\{x_{0},x_{1},x_{2},y_{0},y_{1},y_{2}\}\)</span> and its edges are</div>
+<div class="displaymath process-math" id="sec-9-1-DegreesIsomorphism-40-1-1-9">
+\begin{equation*}
+\{x_{0},x_{1}\}, \{x_{1},x_{2}\}, \{x_{2},x_{0}\}, \{y_{0},y_{1}\},\{y_{1},y_{2}\}, \{y_{2},y_{0}\}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-40-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="sec-9-1-DegreesIsomorphism-40-1-2">Insert FIGURE 9.10: Two non-isomorphic graphs with degree sequence<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-40-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="sec-9-1-DegreesIsomorphism-40-1-3">They both have degree sequence <span class="process-math">\((2,2,2,2,2,2)\text{,}\)</span> but are not isomorphic. This may feel obvious from Figure ??, but it still requires a proof.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-40-1-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="sec-9-1-DegreesIsomorphism-40-1-4">We use proof by contradiction. Assume that there is an isomorphism <span class="process-math">\(f:\{0,1,2,3,4,5\}\rightarrow \{x_{0},x_{1},x_{2},y_{0},y_{1},y_{2}\}\)</span> from <span class="process-math">\(C_{6}\)</span> to <span class="process-math">\(H\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-40-1-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="sec-9-1-DegreesIsomorphism-40-1-5">Without loss of generality, assume that <span class="process-math">\(f(0)=x_{0}\text{.}\)</span> Because <span class="process-math">\(1\)</span> is adjacent to <span class="process-math">\(0\text{,}\)</span> <span class="process-math">\(f(1)\)</span> is adjacent to <span class="process-math">\(f(0)\text{.}\)</span> Again, without loss of generality, assume that <span class="process-math">\(f(1)=x_{1}\text{.}\)</span> Because <span class="process-math">\(5\sim 0\text{,}\)</span> <span class="process-math">\(f(5)\)</span> is adjacent to <span class="process-math">\(f(0)=x_{0}\text{.}\)</span> Therefore, <span class="process-math">\(f(5)=x_{2}\text{.}\)</span> Now <span class="process-math">\(1\)</span> and <span class="process-math">\(5\)</span> are not adjacent and therefore, <span class="process-math">\(f(1)=x_{1}\)</span> and <span class="process-math">\(f(5)=x_{2}\)</span> are not adjacent, contradiction. This proves that the graphs <span class="process-math">\(C_{6}\)</span> and <span class="process-math">\(H\)</span> are not isomorphic.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-40-1-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 9.1.19"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-40" title="Copy heading and permalink for Example 9.1.19" aria-label="Copy heading and permalink for Example 9.1.19">🔗</a></div>
+</article></details>
+<div class="para" id="sec-9-1-DegreesIsomorphism-41">The previous example shows that a proof of graph non-isomorphism is by contradiction. On the other hand to show that a graph <span class="process-math">\(G=(V,E)\)</span> and <span class="process-math">\(H=(W,F)\)</span> are isomorphic, one has to present a function <span class="process-math">\(f:V\rightarrow W\)</span> and prove that <span class="process-math">\(f\)</span> is a bijection and that <span class="process-math">\(\{x,y\}\in E\)</span> if and only if <span class="process-math">\(\{f(x),f(y)\}\)</span> for any <span class="process-math">\(x,y\in V\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-41" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="sec-9-1-DegreesIsomorphism-42" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">9.1.20</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2></summary>
+<article class="example example-like knowl__content">
+<div class="para" id="sec-9-1-DegreesIsomorphism-42-1-1">Consider the two graphs in Figure ??.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-42-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="sec-9-1-DegreesIsomorphism-42-1-2">INSERT FIGURE 9.11: Two isomorphic graphs with degree sequence (3,3,3,3,3,3).<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-42-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="sec-9-1-DegreesIsomorphism-42-1-3">The graph <span class="process-math">\(G=(V,E)\)</span> on the left has vertex set <span class="process-math">\(V=\mathbb{Z}_{6}\)</span> and <span class="process-math">\(x\sim y\)</span> if and only if <span class="process-math">\(x-y\equiv 1,3,5\pmod{6}\text{.}\)</span> The graph <span class="process-math">\(H=(W,F)\)</span> on the right has vertex set <span class="process-math">\(W=\{z_{1},z_{2},z_{3},z_{4},z_{5},z_{6}\}\text{,}\)</span> where <span class="process-math">\(z_{i}\sim z_{j}\)</span> if and only if <span class="process-math">\(i\in \{1,2,3\}\)</span> and <span class="process-math">\(j\in \{4,5,6\}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-42-1-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="sec-9-1-DegreesIsomorphism-42-1-4">We claim that the graphs <span class="process-math">\(G\)</span> and <span class="process-math">\(H\)</span> are isomorphic.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-42-1-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para logical" id="sec-9-1-DegreesIsomorphism-42-1-5">
+<div class="para">To do this, we define the function <span class="process-math">\(f:\mathbb{Z}_{6}\rightarrow \{z_{1},z_{2},z_{3},z_{4},z_{5},z_{6}\},\)</span> where</div>
+<div class="displaymath process-math" id="sec-9-1-DegreesIsomorphism-42-1-5-2">
+\begin{align*}
+f(0)=z_{1},f(1)&amp;=z_{4},f(2)=z_{2},\\
+f(3)=z_{5},f(4)&amp;=z_{3},f(5)=z_{6}.
+\end{align*}
+</div>
+<div class="para">It is clear that <span class="process-math">\(f\)</span> is a bijection.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-42-1-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para logical" id="sec-9-1-DegreesIsomorphism-42-1-6">
+<div class="para">The only left to check to verify that <span class="process-math">\(f\)</span> sends edges to edges and non-edges.</div>
+<div class="displaymath process-math" id="sec-9-1-DegreesIsomorphism-42-1-6-2">
+\begin{align*}
+\{0,1\}\in E&amp;\Leftrightarrow \{f(0 ),f(1)\}=\{z_{1},z_{4}\}\in F,\\
+\{0,3\}\in E&amp;\Leftrightarrow \{f(0),f(3)\}=\{z_{1},z_{5}\}\in F,\\
+\{0,5\}\in E&amp;\Leftrightarrow \{f(0),f(5)\}=\{z_{1},z_{6}\}\in F,\\
+\{1,2\}\in E&amp;\Leftrightarrow \{f(1),f(2)\}=\{z_{4},z_{2}\}\in F,\\
+\{1,4\}\in E&amp;\Leftrightarrow \{f(1),f(4)\}=\{z_{4},z_{3}\}\in F,\\
+\{2,3\}\in E&amp;\Leftrightarrow \{f(2),f(3)\}=\{z_{2},z_{5}\}\in F,\\
+\{2,5\}\in E&amp;\Leftrightarrow \{f(2),f(5)\}=\{z_{2},z_{6}\}\in F,\\
+\{3,4\}\in E&amp;\Leftrightarrow \{f(3),f(4)\}=\{z_{5},z_{3}\}\in F,\\
+\{4,5\}\in E&amp;\Leftrightarrow \{f(4),f(5)\}=\{z_{3},z_{6}\}\in F.
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-42-1-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 9.1.20"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-42" title="Copy heading and permalink for Example 9.1.20" aria-label="Copy heading and permalink for Example 9.1.20">🔗</a></div>
+</article></details>
+<div class="para" id="sec-9-1-DegreesIsomorphism-43">Conversely, one may ask how can we tell if a given sequence of non-negative integers is the degree sequence of a graph.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-43" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="definition definition-like" id="sec-9-1-DegreesIsomorphism-44"><h2 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">9.1.21</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2>
+<div class="para" id="sec-9-1-DegreesIsomorphism-44-1-1">Let <span class="process-math">\(n\in \N\)</span> and <span class="process-math">\(d_{1}\geq d_{2}\geq \ldots d_{n}\)</span> be a collection of <span class="process-math">\(n\)</span> non-negative integers. We say that <span class="process-math">\((d_{1},d_{2},\ldots,d_{n})\)</span> is graphic if there is a graph <span class="process-math">\(G=(V,E)\)</span> with vertex set <span class="process-math">\(\{x_{1},\ldots,x_{n}\}\)</span> such that <span class="process-math">\(d(x_{j})=d_{j}\)</span> for <span class="process-math">\(1\leq j\leq n\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-44-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 9.1.21"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-44" title="Copy heading and permalink for Definition 9.1.21" aria-label="Copy heading and permalink for Definition 9.1.21">🔗</a></div>
+</article>
+<details id="sec-9-1-DegreesIsomorphism-45" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">9.1.22</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2></summary>
+<article class="example example-like knowl__content">
+<div class="para" id="sec-9-1-DegreesIsomorphism-45-1-1">The sequence <span class="process-math">\((0,0,0)\)</span> is graphic because the graph with three vertices and no edges has the degree sequence <span class="process-math">\((0,0,0)\text{.}\)</span> The sequence <span class="process-math">\((1,1)\)</span> is graphic as the complete graph <span class="process-math">\(K_{2}\)</span> on two vertices has degree sequence <span class="process-math">\((1,1)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-45-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 9.1.22"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-45" title="Copy heading and permalink for Example 9.1.22" aria-label="Copy heading and permalink for Example 9.1.22">🔗</a></div>
+</article></details>
+<details id="sec-9-1-DegreesIsomorphism-46" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">9.1.23</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2></summary>
+<article class="example example-like knowl__content">
+<div class="para" id="sec-9-1-DegreesIsomorphism-46-1-1">The sequence <span class="process-math">\((2,1,1)\)</span> is graphic because the path <span class="process-math">\(P_{3}\)</span> on three vertices has degree sequence <span class="process-math">\((2,1,1)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-46-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 9.1.23"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-46" title="Copy heading and permalink for Example 9.1.23" aria-label="Copy heading and permalink for Example 9.1.23">🔗</a></div>
+</article></details>
+<details id="sec-9-1-DegreesIsomorphism-47" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">9.1.24</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2></summary>
+<article class="example example-like knowl__content">
+<div class="para" id="sec-9-1-DegreesIsomorphism-47-1-1">The sequence <span class="process-math">\((2,2,1)\)</span> is not graphic. By contradiction, assume that there is a graph <span class="process-math">\(G\)</span> with degree sequence <span class="process-math">\((2,2,1)\text{.}\)</span> By Corollary <a href="sec-9-1-DegreesIsomorphism.html#cor-sum_degrees_even" class="xref" data-knowl="./knowl/xref/cor-sum_degrees_even.html" data-reveal-label="Reveal" data-close-label="Close" title="Corollary 9.1.17">Corollary 9.1.17</a>, the sum of the degrees <span class="process-math">\(2+2+1=5\)</span> should be a non-negative even integer, but it is not. This contradiction shows that the sequence <span class="process-math">\((2,2,1)\)</span> is not graphic.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-47-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 9.1.24"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-47" title="Copy heading and permalink for Example 9.1.24" aria-label="Copy heading and permalink for Example 9.1.24">🔗</a></div>
+</article></details>
+<details id="sec-9-1-DegreesIsomorphism-48" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">9.1.25</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2></summary>
+<article class="example example-like knowl__content">
+<div class="para" id="sec-9-1-DegreesIsomorphism-48-1-1">The sequence <span class="process-math">\((2,2,0)\)</span> is not graphic. By contradiction, assume that there is a graph <span class="process-math">\(G\)</span> with degree sequence <span class="process-math">\((2,2,0)\text{.}\)</span> This means that <span class="process-math">\(G\)</span> has three vertices, let us call them <span class="process-math">\(v_{1}, v_{2},\)</span> and <span class="process-math">\(v_{3}\)</span> and that two of them, say <span class="process-math">\(v_{1}\)</span> and <span class="process-math">\(v_{2}\)</span> have degree <span class="process-math">\(2\)</span> and the other vertex, <span class="process-math">\(v_{3}\text{,}\)</span> has degree <span class="process-math">\(0\text{.}\)</span> Because <span class="process-math">\(v_{1}\)</span> has degree <span class="process-math">\(2\)</span> and there are only three vertices in the graph, it means that <span class="process-math">\(v_{1}\)</span> must be adjacent to both <span class="process-math">\(v_{2}\)</span> and <span class="process-math">\(v_{3}\text{.}\)</span> This implies that <span class="process-math">\(d(v_{3})\geq 1\text{,}\)</span> contradiction with <span class="process-math">\(d(v_{3})=0\text{.}\)</span> This proves that the sequence <span class="process-math">\((2,2,0)\)</span> is not graphic.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-48-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 9.1.25"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-48" title="Copy heading and permalink for Example 9.1.25" aria-label="Copy heading and permalink for Example 9.1.25">🔗</a></div>
+</article></details>
+<details id="sec-9-1-DegreesIsomorphism-49" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">9.1.26</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2></summary>
+<article class="example example-like knowl__content">
+<div class="para" id="sec-9-1-DegreesIsomorphism-49-1-1">Consider the sequence <span class="process-math">\((2,2,2)\text{.}\)</span> Some experimentation will show us that this sequence is graphic as the complete graph <span class="process-math">\(K_{3}\)</span> has the degree sequence <span class="process-math">\((2,2,2)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-49-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 9.1.26"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-49" title="Copy heading and permalink for Example 9.1.26" aria-label="Copy heading and permalink for Example 9.1.26">🔗</a></div>
+</article></details>
+<details id="sec-9-1-DegreesIsomorphism-50" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">9.1.27</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2></summary>
+<article class="example example-like knowl__content">
+<div class="para" id="sec-9-1-DegreesIsomorphism-50-1-1">The sequence <span class="process-math">\((2,2,2,2,2,2)\)</span> is also graphic, and that it can be realized by <span class="process-math">\(C_{6}\)</span> or the union of two disjoint copies of <span class="process-math">\(C_{3}\text{,}\)</span> see Figure ??.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-50-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 9.1.27"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-50" title="Copy heading and permalink for Example 9.1.27" aria-label="Copy heading and permalink for Example 9.1.27">🔗</a></div>
+</article></details>
+<details id="sec-9-1-DegreesIsomorphism-51" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">9.1.28</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2></summary>
+<article class="example example-like knowl__content">
+<div class="para" id="sec-9-1-DegreesIsomorphism-51-1-1">Is it possible to have a network of <span class="process-math">\(9\)</span> people such that each person has exactly <span class="process-math">\(3\)</span> friends in this group. We assume that the friendship relationship is symmetric, namely that if <span class="process-math">\(y\)</span> is a friend of <span class="process-math">\(x\text{,}\)</span> then <span class="process-math">\(x\)</span> is a friend of <span class="process-math">\(y\text{.}\)</span> By our previous discussions, the problem above is equivalent to the existence of a graph on <span class="process-math">\(9\)</span> vertices, where the degree of each vertex is <span class="process-math">\(3\text{.}\)</span> If that were possible, then by the Handshaking Lemma, <span class="process-math">\(3\cdot 9=2|E|\text{,}\)</span> where <span class="process-math">\(E\)</span> is the set of edges in this graph. That implies <span class="process-math">\(|E|=27/2=13.5\text{,}\)</span> contradiction as the <span class="process-math">\(|E|\)</span> is a natural number. This exercise proves that the sequence <span class="process-math">\((3,3,3,3,3,3,3,3,3)\)</span> is not graphic.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-51-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 9.1.28"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-51" title="Copy heading and permalink for Example 9.1.28" aria-label="Copy heading and permalink for Example 9.1.28">🔗</a></div>
+</article></details>
+<article class="definition definition-like" id="sec-9-1-DegreesIsomorphism-52"><h2 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">9.1.29</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2>
+<div class="para" id="sec-9-1-DegreesIsomorphism-52-1-1">Let <span class="process-math">\(k\)</span> be a non-negative integer. A graph <span class="process-math">\(G=(V,E)\)</span> is called <span class="process-math">\(k\)</span>-regular if each vertex of <span class="process-math">\(G\)</span> has degree <span class="process-math">\(k\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-52-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 9.1.29"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-52" title="Copy heading and permalink for Definition 9.1.29" aria-label="Copy heading and permalink for Definition 9.1.29">🔗</a></div>
+</article>
+<div class="para" id="sec-9-1-DegreesIsomorphism-53">The previous example shows that there are no <span class="process-math">\(3\)</span>-regular graphs on <span class="process-math">\(9\)</span> vertices. More generally, the following result holds.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-53" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="proposition theorem-like" id="sec-9-1-DegreesIsomorphism-54"><h2 class="heading">
+<span class="type">Proposition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">9.1.30</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2>
+<div class="para" id="sec-9-1-DegreesIsomorphism-54-1-1">If <span class="process-math">\(n\)</span> and <span class="process-math">\(k\)</span> are two odd natural number such that <span class="process-math">\(1\leq k&lt;n\text{,}\)</span> then there are no <span class="process-math">\(k\)</span>-regular graphs on <span class="process-math">\(n\)</span> vertices.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-54-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proposition 9.1.30"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-54" title="Copy heading and permalink for Proposition 9.1.30" aria-label="Copy heading and permalink for Proposition 9.1.30">🔗</a></div>
+</article>
+<details id="sec-9-1-DegreesIsomorphism-55" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h2 class="heading"><span class="type">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2></summary>
+<article class="hiddenproof knowl__content">
+<div class="para" id="sec-9-1-DegreesIsomorphism-55-1">We use proof by contradiction. Assume that there exists a <span class="process-math">\(k\)</span>-regular graph on <span class="process-math">\(n\)</span> vertices and let <span class="process-math">\(G=(V,E)\)</span> be one such graph. The number of edges <span class="process-math">\(|E|\)</span> is a natural number and therefore, <span class="process-math">\(2|E|\)</span> is an even natural number.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-55-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-9-1-DegreesIsomorphism-55-2">By the Handshaking Lemma, <span class="process-math">\(2|E|=\sum_{x\in V}d(x)=\sum_{x\in V}k=kn\text{.}\)</span> Because <span class="process-math">\(k\)</span> and <span class="process-math">\(n\)</span> are odd, <span class="process-math">\(kn\)</span> is odd. Therefore, <span class="process-math">\(2|E|\)</span> is odd, contradiction with <span class="process-math">\(2|E|\)</span> even.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-55-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 9.1.3"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-55" title="Copy heading and permalink for Proof 9.1.3" aria-label="Copy heading and permalink for Proof 9.1.3">🔗</a></div>
+</article></details>
+<div class="para" id="sec-9-1-DegreesIsomorphism-56">One may wonder what happens for other values of <span class="process-math">\(n\)</span> and <span class="process-math">\(k\text{.}\)</span> Let us start with some examples.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-56" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="sec-9-1-DegreesIsomorphism-57" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">9.1.31</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2></summary>
+<article class="example example-like knowl__content">
+<div class="para" id="sec-9-1-DegreesIsomorphism-57-1-1">If <span class="process-math">\(n\geq 3\)</span> and <span class="process-math">\(k=2\text{,}\)</span> then there is a <span class="process-math">\(2\)</span>-regular graph on <span class="process-math">\(n\)</span> vertices, namely the cycle <span class="process-math">\(C_{n}\)</span> on <span class="process-math">\(n\)</span> vertices. Actually, if <span class="process-math">\(n\geq 6\text{,}\)</span> then there will be at least two <span class="process-math">\(2\)</span>-regular graphs on <span class="process-math">\(n\)</span> vertices. For example, if <span class="process-math">\(n=6\text{,}\)</span> we have two <span class="process-math">\(2\)</span>-regular graphs on <span class="process-math">\(6\)</span> vertices, see Figure ??.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-57-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 9.1.31"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-57" title="Copy heading and permalink for Example 9.1.31" aria-label="Copy heading and permalink for Example 9.1.31">🔗</a></div>
+</article></details>
+<article class="proposition theorem-like" id="prop-2regcycle"><h2 class="heading">
+<span class="type">Proposition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">9.1.32</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2>
+<div class="para logical" id="prop-2regcycle-1-1">
+<div class="para">Let <span class="process-math">\(G=(V,E)\)</span> be a connected graph.</div>
+<ol class="decimal" id="prop-2regcycle-1-1-2">
+<li id="prop-2regcycle-1-1-2-1">
+<div class="para" id="prop-2regcycle-1-1-2-1-1">If <span class="process-math">\(G\)</span> is <span class="process-math">\(1\)</span>-regular, then <span class="process-math">\(G\)</span> is the complete graph <span class="process-math">\(K_{2}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prop-2regcycle-1-1-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#prop-2regcycle-1-1-2-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li id="prop-2regcycle-1-1-2-2">
+<div class="para" id="prop-2regcycle-1-1-2-2-1">If <span class="process-math">\(G\)</span> is <span class="process-math">\(2\)</span>-regular, then <span class="process-math">\(G\)</span> is a cycle.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prop-2regcycle-1-1-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#prop-2regcycle-1-1-2-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prop-2regcycle-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proposition 9.1.32"><a tabindex="-1" href="#prop-2regcycle" title="Copy heading and permalink for Proposition 9.1.32" aria-label="Copy heading and permalink for Proposition 9.1.32">🔗</a></div>
+</article>
+<details id="sec-9-1-DegreesIsomorphism-59" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h2 class="heading"><span class="type">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2></summary>
+<article class="hiddenproof knowl__content">
+<div class="para logical" id="sec-9-1-DegreesIsomorphism-59-1">
+<div class="para">Assume that <span class="process-math">\(V=\{v_{1},\ldots,v_{n}\}\)</span> for some <span class="process-math">\(n\geq 1\text{.}\)</span>
+</div>
+<ol class="decimal" id="sec-9-1-DegreesIsomorphism-59-1-3">
+<li id="sec-9-1-DegreesIsomorphism-59-1-3-1">
+<div class="para" id="sec-9-1-DegreesIsomorphism-59-1-3-1-1">Assume that <span class="process-math">\(G\)</span> is <span class="process-math">\(1\)</span>-regular. This means that each vertex of <span class="process-math">\(G\)</span> has degree one. We will prove that <span class="process-math">\(n=2, V=\{v_{1},v_{2}\}\text{,}\)</span> and <span class="process-math">\(v_{1}\)</span> and <span class="process-math">\(v_{2}\)</span> are adjacent.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-59-1-3-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-9-1-DegreesIsomorphism-59-1-3-1-2">By contradiction, assume that <span class="process-math">\(n\geq 3\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-59-1-3-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-9-1-DegreesIsomorphism-59-1-3-1-3">Consider the vertex <span class="process-math">\(v_{1}\text{.}\)</span> Because <span class="process-math">\(d(v_{1})=1\text{,}\)</span> there is a exactly one vertex in <span class="process-math">\(G\)</span> that is adjacent with <span class="process-math">\(v_{1}\text{.}\)</span> Without loss of generality, assume that this vertex is <span class="process-math">\(v_{2}\text{.}\)</span> Consider now the vertex <span class="process-math">\(v_{3}\text{.}\)</span> It cannot be adjacent to <span class="process-math">\(v_{1}\)</span> or <span class="process-math">\(v_{2}\)</span> as that would imply that <span class="process-math">\(d(v_{1})\geq 2\)</span> or <span class="process-math">\(d(v_{2})\geq 2\text{.}\)</span> Hence, <span class="process-math">\(v_{3}\)</span> is adjacent to another vertex, say <span class="process-math">\(v_{4}\text{,}\)</span> and <span class="process-math">\(v_{4}\)</span> is the only neighbor of <span class="process-math">\(v_{3}\text{.}\)</span> Because the graph <span class="process-math">\(G\)</span> is connected, it must contain a path from <span class="process-math">\(v_{1}\)</span> to <span class="process-math">\(v_{3}\text{.}\)</span> However, there is no such path because <span class="process-math">\(v_{1}\)</span> is only adjacent to <span class="process-math">\(v_{2}\)</span> and <span class="process-math">\(v_{3}\)</span> is only adjacent to <span class="process-math">\(v_{4}\text{.}\)</span> This is a contradiction with our assumption that <span class="process-math">\(n\geq 3\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-59-1-3-1-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-9-1-DegreesIsomorphism-59-1-3-1-4">If <span class="process-math">\(n=1\text{,}\)</span> then <span class="process-math">\(V=\{v_{1}\}\)</span> and <span class="process-math">\(E=\emptyset\text{.}\)</span> This means that <span class="process-math">\(d(v_{1})=0\text{,}\)</span> contradiction with <span class="process-math">\(d(v_{1})=1\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-59-1-3-1-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-9-1-DegreesIsomorphism-59-1-3-1-5">If <span class="process-math">\(n=2\text{,}\)</span> then <span class="process-math">\(V=\{v_{1},v_{2}\}\text{.}\)</span> Because <span class="process-math">\(d(v_{1})=d(v_{2})=1\text{,}\)</span> <span class="process-math">\(v_{1}\)</span> and <span class="process-math">\(v_{2}\)</span> must be adjacent. Hence, <span class="process-math">\(G\)</span> is the complete graph <span class="process-math">\(K_{2}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-59-1-3-1-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-59-1-3-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li id="sec-9-1-DegreesIsomorphism-59-1-3-2">
+<div class="para" id="sec-9-1-DegreesIsomorphism-59-1-3-2-1">Assume that <span class="process-math">\(G\)</span> is a <span class="process-math">\(2\)</span>-regular connected graph.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-59-1-3-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-9-1-DegreesIsomorphism-59-1-3-2-2">Consider the vertex <span class="process-math">\(v_{1}\text{.}\)</span> Without loss of generality, assume that it is adjacent to <span class="process-math">\(v_{2}\text{.}\)</span> Because <span class="process-math">\(d(v_{2})=2\)</span> and <span class="process-math">\(v_{2}\)</span> is adjacent to <span class="process-math">\(v_{1}\text{,}\)</span> <span class="process-math">\(v_{2}\)</span> has precisely one other neighbor, let us call it <span class="process-math">\(v_{3}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-59-1-3-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-9-1-DegreesIsomorphism-59-1-3-2-3">If <span class="process-math">\(n=3\text{,}\)</span> because <span class="process-math">\(d(v_{1})=d(v_{3})=2\text{,}\)</span> we must also have that <span class="process-math">\(v_{3}\)</span> and <span class="process-math">\(v_{1}\)</span> are adjacent. Therefore, the graph is the cycle on three vertices in this case.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-59-1-3-2-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-9-1-DegreesIsomorphism-59-1-3-2-4">If <span class="process-math">\(n\geq 4\text{,}\)</span> then, because <span class="process-math">\(d(v_{3})=2\)</span> and <span class="process-math">\(v_{3}\)</span> is adjacent to <span class="process-math">\(v_{2}\text{,}\)</span> <span class="process-math">\(v_{3}\)</span> has precisely one other neighbor. Without loss of generality, assume that this neighbor is <span class="process-math">\(v_{4}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-59-1-3-2-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-9-1-DegreesIsomorphism-59-1-3-2-5">If <span class="process-math">\(n=4\text{,}\)</span> because <span class="process-math">\(d(v_{1})=d(v_{4})=2\text{,}\)</span> we must have that <span class="process-math">\(v_{4}\)</span> and <span class="process-math">\(v_{1}\)</span> are adjacent. Hence, the graph <span class="process-math">\(G\)</span> is the cycle on four vertices in this case.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-59-1-3-2-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-9-1-DegreesIsomorphism-59-1-3-2-6">If <span class="process-math">\(n\geq 5\text{,}\)</span> then, because <span class="process-math">\(d(v_{4})=2\)</span> and <span class="process-math">\(v_{4}\)</span> is adjacent to <span class="process-math">\(v_{3}\text{,}\)</span> there is exactly another neighbor of <span class="process-math">\(v_{4}\text{.}\)</span> Without loss of generality, assume that this neighbor is <span class="process-math">\(v_{5}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-59-1-3-2-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-9-1-DegreesIsomorphism-59-1-3-2-7">If <span class="process-math">\(n=5\text{,}\)</span> because <span class="process-math">\(d(v_{1})=d(v_{5})=2\text{,}\)</span> we must have that <span class="process-math">\(v_{1}\)</span> and <span class="process-math">\(v_{5}\)</span> are adjacent. Therefore, the graph <span class="process-math">\(G\)</span> is the cycle on <span class="process-math">\(5\)</span> vertices in this situation.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-59-1-3-2-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-9-1-DegreesIsomorphism-59-1-3-2-8">If <span class="process-math">\(n\geq 6\text{,}\)</span> the proof continues as above and leads to <span class="process-math">\(G\)</span> being the cycle on <span class="process-math">\(n\)</span> vertices.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-59-1-3-2-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-59-1-3-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-59-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 9.1.4"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-59" title="Copy heading and permalink for Proof 9.1.4" aria-label="Copy heading and permalink for Proof 9.1.4">🔗</a></div>
+</article></details>
+<article class="corollary theorem-like" id="sec-9-1-DegreesIsomorphism-60"><h2 class="heading">
+<span class="type">Corollary</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">9.1.33</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2>
+<div class="para logical" id="sec-9-1-DegreesIsomorphism-60-1-1">
+<div class="para">Let <span class="process-math">\(G\)</span> be a graph.</div>
+<ol class="decimal" id="sec-9-1-DegreesIsomorphism-60-1-1-2">
+<li id="sec-9-1-DegreesIsomorphism-60-1-1-2-1">
+<div class="para" id="sec-9-1-DegreesIsomorphism-60-1-1-2-1-1">If <span class="process-math">\(G\)</span> is <span class="process-math">\(1\)</span>-regular, then <span class="process-math">\(G\)</span> is the disjoint union of one or more complete graphs <span class="process-math">\(K_{2}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-60-1-1-2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-60-1-1-2-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li id="sec-9-1-DegreesIsomorphism-60-1-1-2-2">
+<div class="para" id="sec-9-1-DegreesIsomorphism-60-1-1-2-2-1">If <span class="process-math">\(G\)</span> is <span class="process-math">\(2\)</span>-regular, then <span class="process-math">\(G\)</span> is the disjoint union of cycles.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-60-1-1-2-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-60-1-1-2-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-60-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Corollary 9.1.33"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-60" title="Copy heading and permalink for Corollary 9.1.33" aria-label="Copy heading and permalink for Corollary 9.1.33">🔗</a></div>
+</article>
+<details id="sec-9-1-DegreesIsomorphism-61" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">9.1.34</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2></summary>
+<article class="example example-like knowl__content">
+<div class="para" id="sec-9-1-DegreesIsomorphism-61-1-1">The previous result does not extend to <span class="process-math">\(k\)</span>-regular for <span class="process-math">\(k\geq 3\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-61-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="sec-9-1-DegreesIsomorphism-61-1-2">However, we can show that for any natural number <span class="process-math">\(n\)</span> and any <span class="process-math">\(k\)</span> such that <span class="process-math">\(1\leq k\leq n-1\)</span> with <span class="process-math">\(kn\)</span> even, there is a <span class="process-math">\(k\)</span>-regular graph on <span class="process-math">\(n\)</span> vertices.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-61-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="sec-9-1-DegreesIsomorphism-61-1-3">Because <span class="process-math">\(kn\)</span> is even, we get that <span class="process-math">\(k\)</span> is even or <span class="process-math">\(n\)</span> is even.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-61-1-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="sec-9-1-DegreesIsomorphism-61-1-4">If <span class="process-math">\(k\)</span> is even, let us write <span class="process-math">\(k=2\ell\text{,}\)</span> for <span class="process-math">\(\ell\in \mathbb{N}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-61-1-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para logical" id="sec-9-1-DegreesIsomorphism-61-1-5">
+<div class="para">We construct a <span class="process-math">\(k\)</span>-regular graph <span class="process-math">\(\mathcal{C}_{n,k}\)</span> on <span class="process-math">\(n\)</span> vertices as follows:</div>
+<ol class="decimal" id="sec-9-1-DegreesIsomorphism-61-1-5-4">
+<li id="sec-9-1-DegreesIsomorphism-61-1-5-4-1">
+<div class="para" id="sec-9-1-DegreesIsomorphism-61-1-5-4-1-1">The vertex set of <span class="process-math">\(\mathcal{C}_{n,k}\)</span> is the set <span class="process-math">\(\mathbb{Z}_{n}=\{0,1,\ldots,n-1\}\)</span> of integers modulo <span class="process-math">\(n\text{.}\)</span> Informally, think of the vertices of <span class="process-math">\(\mathcal{C}_{n,k}\)</span> as the nodes of a regular <span class="process-math">\(n\)</span>-gon.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-61-1-5-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-61-1-5-4-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li id="sec-9-1-DegreesIsomorphism-61-1-5-4-2">
+<div class="para" id="sec-9-1-DegreesIsomorphism-61-1-5-4-2-1">We define the edges of the graph <span class="process-math">\(\mathcal{C}_{n,k}\)</span> as follows. For each vertex <span class="process-math">\(a\text{,}\)</span> the neighbors of <span class="process-math">\(a\)</span> are <span class="process-math">\(a+1,\ldots,a+\ell\)</span> and <span class="process-math">\(a-1,\ldots,a-\ell\text{,}\)</span> where all the additions and subtractions are done modulo <span class="process-math">\(n\text{.}\)</span> Informally, each vertex <span class="process-math">\(a\)</span> is adjacent to the closest clockwise <span class="process-math">\(\ell\)</span> nodes and to the closest counterclockwise <span class="process-math">\(\ell\)</span> nodes of of the regular <span class="process-math">\(n\)</span>-gon.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-61-1-5-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-61-1-5-4-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+</ol>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-61-1-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="sec-9-1-DegreesIsomorphism-61-1-6">When <span class="process-math">\(k=4\)</span> and <span class="process-math">\(n=8\text{,}\)</span> the vertices of the graph <span class="process-math">\(\mathcal{C}_{8,4}\)</span> are the integers modulo <span class="process-math">\(8\text{:}\)</span> <span class="process-math">\(\{0,1,2,3,4,5,6,7\}\text{,}\)</span> and <span class="process-math">\(x\)</span> and <span class="process-math">\(y\)</span> are adjacent if and only if <span class="process-math">\(x-y\in \{1,-1,2,-2\}=\{1,7,2,6\}\text{.}\)</span> The graph <span class="process-math">\(\mathcal{C}_{8,4}\)</span> is the graph on the left in Figure ??.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-61-1-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="sec-9-1-DegreesIsomorphism-61-1-7">When <span class="process-math">\(k=4\)</span> and <span class="process-math">\(n=10\text{,}\)</span> the vertices of the graph <span class="process-math">\(\mathcal{C}_{10,4}\)</span> are the integers modulo <span class="process-math">\(10\text{:}\)</span> <span class="process-math">\(\{0,1,2,3,4,5,6,7,8,9\}\text{,}\)</span> and <span class="process-math">\(x\)</span> and <span class="process-math">\(y\)</span> are adjacent if and only if <span class="process-math">\(x-y\in \{1,-1,2,-2\}=\{1,9,2,8\}\text{.}\)</span> The graph <span class="process-math">\(\mathcal{C}_{10,4}\)</span> is the graph on the right in Figure ??.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-61-1-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="sec-9-1-DegreesIsomorphism-61-1-8">INSERT FIGURE 9.12 Two 4-regular graph<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-61-1-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="sec-9-1-DegreesIsomorphism-61-1-9">If <span class="process-math">\(k\)</span> is odd, then <span class="process-math">\(n\)</span> must be even. Denote <span class="process-math">\(k=2m+1\)</span> and <span class="process-math">\(n=2n'\text{,}\)</span> for <span class="process-math">\(m,n'\in \mathbb{N}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-61-1-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="sec-9-1-DegreesIsomorphism-61-1-10">Because <span class="process-math">\(k-1=2m\text{,}\)</span> we first construct <span class="process-math">\(\mathcal{C}_{n,k-1}\)</span> as above. This graph has <span class="process-math">\(n\)</span> vertices and is <span class="process-math">\((k-1)\)</span>-regular. To change this graph into a <span class="process-math">\(k\)</span>-regular graph, for each <span class="process-math">\(a\in \{0,1,\ldots,n'\}\text{,}\)</span> make <span class="process-math">\(a\)</span> and <span class="process-math">\(a+n'\)</span> adjacent. Denote by <span class="process-math">\(\mathcal{D}_{n,k}\)</span> the resulting graph.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-61-1-10" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="sec-9-1-DegreesIsomorphism-61-1-11">INSERT FIGURE 9.13 A 5-regular graph<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-61-1-11" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="sec-9-1-DegreesIsomorphism-61-1-12">See Figure ?? for an illustration of <span class="process-math">\(\mathcal{D}_{8,5}\)</span> for <span class="process-math">\(n=8=2\cdot 4\)</span> and <span class="process-math">\(k=5\text{.}\)</span> The vertices are the integers modulo <span class="process-math">\(8\text{:}\)</span> <span class="process-math">\(\{0,1,2,3,4,5,6,7\}\)</span> and <span class="process-math">\(x\sim y\)</span> if and only if <span class="process-math">\(x-y\in \{1,-1,2,-2,4\}=\{1,7,2,6,4\}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-61-1-12" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 9.1.34"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-61" title="Copy heading and permalink for Example 9.1.34" aria-label="Copy heading and permalink for Example 9.1.34">🔗</a></div>
+</article></details>
+<div class="para" id="sec-9-1-DegreesIsomorphism-62">We now present an recursive algorithm that may be used to determine whether or not a given sequence <span class="process-math">\((d_{1},\ldots,d_{n})\)</span> is graphic. This is based on the following theorem which was obtained by Havel in 1955, and independently by Hakimi in 1962 and is now known as the Havel-Hakimi theorem or algorithm.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-62" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="theorem theorem-like" id="thm-havel_hakimi"><h2 class="heading">
+<span class="type">Theorem</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">9.1.35</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="title">Havel-Hakimi.</span>
+</h2>
+<div class="para" id="thm-havel_hakimi-2-1">Let <span class="process-math">\(n\in \mathbb{N}, n\geq 2\text{.}\)</span> Assume that <span class="process-math">\((d_{1},\ldots,d_{n})\)</span> is non-increasing sequence of non-negative integers, <span class="process-math">\(d_{1}\geq d_{2}\geq \ldots \geq d_{n}\geq 0\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-havel_hakimi-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="thm-havel_hakimi-2-2">Let <span class="process-math">\(t=d_{1}\text{.}\)</span> The sequence <span class="process-math">\((d_{1},\ldots,d_{n})\)</span> is graphic if and only if the sequence <span class="process-math">\((d_{2}-1,\ldots,d_{t+1}-1,d_{t+2},\ldots,d_{n})\)</span> is graphic.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#thm-havel_hakimi-2-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Theorem 9.1.35: Havel-Hakimi"><a tabindex="-1" href="#thm-havel_hakimi" title="Copy heading and permalink for Theorem 9.1.35: Havel-Hakimi" aria-label="Copy heading and permalink for Theorem 9.1.35: Havel-Hakimi">🔗</a></div>
+</article>
+<details id="sec-9-1-DegreesIsomorphism-64" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h2 class="heading"><span class="type">Proof<span class="period heading-divison-mark heading-divison-mark__period">.</span></span></h2></summary>
+<article class="hiddenproof knowl__content">
+<div class="para logical" id="sec-9-1-DegreesIsomorphism-64-1">
+<div class="para">Assume that <span class="process-math">\((d_{2}-1,\ldots,d_{t+1}-1,d_{t+2},\ldots, d_{n})\)</span> is a graphic sequence. This means that there is a graph <span class="process-math">\(H\)</span> with vertex set <span class="process-math">\(\{v_{2},\ldots,v_{n}\}\)</span> such that</div>
+<div class="displaymath process-math" id="sec-9-1-DegreesIsomorphism-64-1-4">
+\begin{align*}
+d(v_{i})&amp;=d_{i}-1, \forall i\in \{2,\ldots,t+1\},\\
+d(v_{j})&amp;=d_{j}, \forall j\in \{t+2,\ldots, n\}.
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-64-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="sec-9-1-DegreesIsomorphism-64-2">
+<div class="para">Construct a new graph <span class="process-math">\(G\)</span> by adding a new vertex <span class="process-math">\(v_{1}\)</span> to the vertex set of <span class="process-math">\(H\)</span> and by adding the edges</div>
+<div class="displaymath process-math" id="sec-9-1-DegreesIsomorphism-64-2-4">
+\begin{equation*}
+\{v_{1},v_{2}\},\ldots, \{v_{1},v_{t+1}\}.
+\end{equation*}
+</div>
+<div class="para">The degree of <span class="process-math">\(v_{1}\)</span> equals <span class="process-math">\(t=d_{1}\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-64-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-9-1-DegreesIsomorphism-64-3">For <span class="process-math">\(i\in \{2,\dots,t+1\}\text{,}\)</span> the vertex <span class="process-math">\(v_{i}\)</span> has degree <span class="process-math">\(d_{i}-1\)</span> in <span class="process-math">\(H\)</span> and therefore, its degree in <span class="process-math">\(G\)</span> will be <span class="process-math">\(d_{i}-1+1=d_{i}\)</span> because <span class="process-math">\(v_{i}\)</span> gets a <em class="emphasis">new</em> neighbor <span class="process-math">\(v_{1}\)</span> in <span class="process-math">\(G\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-64-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-9-1-DegreesIsomorphism-64-4">For <span class="process-math">\(j\in \{t+2,\ldots,n\}\text{,}\)</span> the vertex <span class="process-math">\(v_{j}\)</span> has degree <span class="process-math">\(d_{j}\)</span> in <span class="process-math">\(H\)</span> and does not get any new neighbors in <span class="process-math">\(G\text{.}\)</span> Therefore, the degree of <span class="process-math">\(v_{j}\)</span> in <span class="process-math">\(G\)</span> is also <span class="process-math">\(d_{j}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-64-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-9-1-DegreesIsomorphism-64-5">Hence, for each <span class="process-math">\(\ell\in \{1,\ldots,n\}\text{,}\)</span> the degree of <span class="process-math">\(v_{\ell}\)</span> in <span class="process-math">\(G\)</span> equals <span class="process-math">\(d_{\ell}\text{.}\)</span> This proves that the sequence <span class="process-math">\((d_{1},\ldots,d_{n})\)</span> is graphic.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-64-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-9-1-DegreesIsomorphism-64-6">Assume now that <span class="process-math">\((d_{1},\ldots, d_{n})\)</span> is graphic. Therefore, there is a graph <span class="process-math">\(G=(V,E)\text{,}\)</span> where <span class="process-math">\(V=\{v_{1},\ldots,v_{n}\}\text{,}\)</span> such that for each <span class="process-math">\(i\in [n], d(v_{i})=d_{i}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-64-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="sec-9-1-DegreesIsomorphism-64-7">
+<div class="para">Recall that <span class="process-math">\(t=d(v_{1})=d_{1}\text{.}\)</span> If <span class="process-math">\(v_{1}\)</span> is adjacent to <span class="process-math">\(v_{2},\ldots,v_{t+1}\text{,}\)</span> then let <span class="process-math">\(H\)</span> be the graph obtained from <span class="process-math">\(G\)</span> by deleting <span class="process-math">\(v_{1}\)</span> and the edges containing it:</div>
+<div class="displaymath process-math" id="sec-9-1-DegreesIsomorphism-64-7-7">
+\begin{equation*}
+\{v_{1},v_{2}\},\ldots, \{v_{1},v_{t+1}\}.
+\end{equation*}
+</div>
+<div class="para">The vertex set of <span class="process-math">\(H\)</span> is <span class="process-math">\(\{v_{2},\ldots,v_{t+1},v_{t+2},\ldots,v_{n}\}\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-64-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-9-1-DegreesIsomorphism-64-8">For each <span class="process-math">\(i\in \{2,\ldots,t+1\}\text{,}\)</span> the degree of <span class="process-math">\(v_{i}\)</span> in <span class="process-math">\(H\)</span> equals degree of <span class="process-math">\(v_{i}\)</span> in <span class="process-math">\(G\)</span> minus one as <span class="process-math">\(v_{i}\)</span><em class="emphasis">loses</em> the edge <span class="process-math">\(\{v_{1},v_{i}\}\)</span> in <span class="process-math">\(H\text{.}\)</span> Therefore, the degree of <span class="process-math">\(v_{i}\)</span> in <span class="process-math">\(H\)</span> equals <span class="process-math">\(d_{i}-1\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-64-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-9-1-DegreesIsomorphism-64-9">On the other hand, for each <span class="process-math">\(j\in \{t+2,\ldots,n\}\text{,}\)</span> the degree of the vertex <span class="process-math">\(v_{j}\)</span> in <span class="process-math">\(H\)</span> equals <span class="process-math">\(d_{j}\)</span> which is the degree of <span class="process-math">\(v_{j}\)</span> in <span class="process-math">\(G\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-64-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-9-1-DegreesIsomorphism-64-10">Hence, the degree sequence of <span class="process-math">\(H\)</span> is <span class="process-math">\((d_{2}-1,\ldots,d_{t+1}-1,d_{t+2},\ldots,d_{n})\text{.}\)</span> This finishes the proof of this case.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-64-10" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-9-1-DegreesIsomorphism-64-11">Assume that <span class="process-math">\(v_{1}\)</span> is not adjacent each vertex in the set <span class="process-math">\(\{v_{2},\ldots,v_{t+1}\}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-64-11" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-9-1-DegreesIsomorphism-64-12">Let <span class="process-math">\(a\)</span> be the smallest element of the set <span class="process-math">\(\{2,\ldots,t+1\}\)</span> with the property that <span class="process-math">\(v_{1}\)</span> is not adjacent to <span class="process-math">\(v_{a}\text{.}\)</span> Because <span class="process-math">\(v_{1}\)</span> has degree <span class="process-math">\(d_{1}=t\)</span> and is not adjacent to every vertex in the set <span class="process-math">\(\{v_{2},\ldots,v_{t+1}\}\text{,}\)</span> there must be <span class="process-math">\(b\in \{t+2,\ldots,n\}\)</span> such that <span class="process-math">\(v_{1}\)</span> is adjacent to <span class="process-math">\(v_{b}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-64-12" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-9-1-DegreesIsomorphism-64-13">Because <span class="process-math">\(a\in \{2,\ldots,t+1\}\)</span> and <span class="process-math">\(b\in \{t+2,\ldots,n\}\text{,}\)</span> we must have that <span class="process-math">\(d_{a}\geq d_{b}\text{.}\)</span> Also, <span class="process-math">\(v_{a}\)</span> is not adjacent to <span class="process-math">\(v_{1}\)</span> and <span class="process-math">\(v_{b}\)</span> is adjacent to <span class="process-math">\(v_{1}\text{.}\)</span> Therefore, <span class="process-math">\(v_{a}\)</span> must have a neighbor that <span class="process-math">\(v_{c}\)</span> (for some <span class="process-math">\(c\)</span>) that is not adjacent to <span class="process-math">\(v_{b}\text{,}\)</span> see the left side of Figure ??.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-64-13" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-9-1-DegreesIsomorphism-64-14">INSERT FIGURE 9.14<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-64-14" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-9-1-DegreesIsomorphism-64-15">Construct a new graph <span class="process-math">\(G'=(V',E')\)</span> from <span class="process-math">\(G\)</span> as follows.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-64-15" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="sec-9-1-DegreesIsomorphism-64-16">
+<div class="para">The vertex set <span class="process-math">\(V'\)</span> of <span class="process-math">\(G'\)</span> is the same as the one of <span class="process-math">\(G\text{,}\)</span>
+</div>
+<div class="displaymath process-math" id="sec-9-1-DegreesIsomorphism-64-16-4">
+\begin{equation*}
+V'=V=\{v_{1},\ldots,v_{n}\},
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-64-16" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="sec-9-1-DegreesIsomorphism-64-17">
+<div class="para">The edge set <span class="process-math">\(E'\)</span> of <span class="process-math">\(G'\)</span> is obtained from <span class="process-math">\(E\)</span> by deleting the two edges <span class="process-math">\(\{v_{1},v_{b}\}, \{v_{a},v_{c}\}\)</span> and adding the two edges <span class="process-math">\(\{v_{1},v_{a}\}, \{v_{b},v_{c}\}\)</span> (see the right side of Figure ??):</div>
+<div class="displaymath process-math" id="sec-9-1-DegreesIsomorphism-64-17-6">
+\begin{equation*}
+E'=(E\setminus \{\{v_{1},v_{b}\},\{v_{a},v_{c}\}\})\cup \{\{v_{1},v_{a}\},\{v_{b},v_{c}\}\}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-64-17" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-9-1-DegreesIsomorphism-64-18">At this point, the key observation is the degrees sequence of <span class="process-math">\(G'\)</span> is the same as the degree sequence of <span class="process-math">\(G\text{.}\)</span> In the graph <span class="process-math">\(G'\text{,}\)</span> the number of neighbors of <span class="process-math">\(v_{1}\)</span> that are in the set <span class="process-math">\(\{v_{2},\ldots,v_{t+1}\}\)</span> is strictly larger than the corresponding number in <span class="process-math">\(G\text{.}\)</span> By continuing the above procedure, we will end up with a graph that has the same degree sequence as <span class="process-math">\(G\)</span> and where the vertex <span class="process-math">\(v_{1}\)</span> is adjacent to each of the vertices in the set <span class="process-math">\(\{v_{2},\ldots,v_{t+1}\}\text{.}\)</span> In that situation, we can proceed as in the first half of this proof and conclude that <span class="process-math">\((d_{2}-1,\ldots,d_{t+1}-1,d_{t+2},\ldots,d_{n})\)</span> is graphic. This finishes the proof.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-64-18" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 9.1.5"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-64" title="Copy heading and permalink for Proof 9.1.5" aria-label="Copy heading and permalink for Proof 9.1.5">🔗</a></div>
+</article></details>
+<div class="para" id="sec-9-1-DegreesIsomorphism-65">We illustrate the previous theorem with some examples. The idea of each of these examples is to repeatedly apply Theorem <a href="sec-9-1-DegreesIsomorphism.html#thm-havel_hakimi" class="xref" data-knowl="./knowl/xref/thm-havel_hakimi.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 9.1.35: Havel-Hakimi">Theorem 9.1.35</a> and reduce the initial sequence to a smaller sequence for which we can decide if it is graphic or not.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-65" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="sec-9-1-DegreesIsomorphism-66" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">9.1.36</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2></summary>
+<article class="example example-like knowl__content">
+<div class="para" id="sec-9-1-DegreesIsomorphism-66-1-1">Consider the sequence <span class="process-math">\((2,2,2,2,2,2)\text{.}\)</span> We have that <span class="process-math">\(n=6\)</span> and <span class="process-math">\(d_{j}=2\)</span> for <span class="process-math">\(j\in [6]\text{.}\)</span> By Theorem <a href="sec-9-1-DegreesIsomorphism.html#thm-havel_hakimi" class="xref" data-knowl="./knowl/xref/thm-havel_hakimi.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 9.1.35: Havel-Hakimi">Theorem 9.1.35</a>, <span class="process-math">\((2,2,2,2,2,2)\)</span> is graphic if and only if <span class="process-math">\((2-1,2-1,2,2,2)=(1,1,2,2,2)\)</span> is graphic.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-66-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="sec-9-1-DegreesIsomorphism-66-1-2">In order to apply Theorem <a href="sec-9-1-DegreesIsomorphism.html#thm-havel_hakimi" class="xref" data-knowl="./knowl/xref/thm-havel_hakimi.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 9.1.35: Havel-Hakimi">Theorem 9.1.35</a>, we have to use a non-increasing sequence. Note that as ordered <span class="process-math">\(5\)</span>-tuples <span class="process-math">\((1,1,2,2,2)\neq (2,2,2,1,1)\text{,}\)</span> but <span class="process-math">\((1,1,2,2,2)\)</span> is graphic if and only if <span class="process-math">\((2,2,2,1,1)\)</span> is graphic.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-66-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="sec-9-1-DegreesIsomorphism-66-1-3">By Theorem <a href="sec-9-1-DegreesIsomorphism.html#thm-havel_hakimi" class="xref" data-knowl="./knowl/xref/thm-havel_hakimi.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 9.1.35: Havel-Hakimi">Theorem 9.1.35</a>, <span class="process-math">\((2,2,2,1,1)\)</span> is graphic if and only if <span class="process-math">\((2-1,2-1,1,1)=(1,1,1,1)\)</span> is graphic.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-66-1-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="sec-9-1-DegreesIsomorphism-66-1-4">INSERT FIGURE 9.15<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-66-1-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="sec-9-1-DegreesIsomorphism-66-1-5">The sequence <span class="process-math">\((1,1,1,1)\)</span> is graphic as it is the degree sequence of two disjoint edges or complete graphs <span class="process-math">\(K_{2}\text{,}\)</span> see Figure ??. Working our way backwards, this means that <span class="process-math">\((2,2,2,1,1)\)</span> is also graphic. Note that <span class="process-math">\((2,2,2,1,1)\)</span> is the degree sequence of the path <span class="process-math">\(P_{5}\)</span> and also of the disjoint union of <span class="process-math">\(K_{3}\)</span> and <span class="process-math">\(K_{2}\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-66-1-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 9.1.36"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-66" title="Copy heading and permalink for Example 9.1.36" aria-label="Copy heading and permalink for Example 9.1.36">🔗</a></div>
+</article></details>
+<details id="sec-9-1-DegreesIsomorphism-67" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">9.1.37</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2></summary>
+<article class="example example-like knowl__content">
+<div class="para" id="sec-9-1-DegreesIsomorphism-67-1-1">Consider the sequence <span class="process-math">\((3,3,2,2,1,1,1)\text{.}\)</span> The first test to check if it is graphic is to see if the sum of the entries is even. In this case, <span class="process-math">\(3+3+2+2+1+1+1=13\)</span> which is odd. Therefore, by Prop <a href="sec-9-1-DegreesIsomorphism.html#prop-handshake_lemma" class="xref" data-knowl="./knowl/xref/prop-handshake_lemma.html" data-reveal-label="Reveal" data-close-label="Close" title="Proposition 9.1.16: Handshaking Lemma">Proposition 9.1.16</a>, the sequence <span class="process-math">\((3,3,2,2,1,1,1)\)</span> is not graphic.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-67-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 9.1.37"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-67" title="Copy heading and permalink for Example 9.1.37" aria-label="Copy heading and permalink for Example 9.1.37">🔗</a></div>
+</article></details>
+<details id="sec-9-1-DegreesIsomorphism-68" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">9.1.38</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2></summary>
+<article class="example example-like knowl__content">
+<div class="para logical" id="sec-9-1-DegreesIsomorphism-68-1-1">
+<div class="para">Consider the sequence <span class="process-math">\((3,3,2,2,2,2,1,1)\text{.}\)</span> The sum of these entries is even, but that does not imply that the sequence is graphic. We have to use the Havel-Hakimi Theorem <a href="sec-9-1-DegreesIsomorphism.html#thm-havel_hakimi" class="xref" data-knowl="./knowl/xref/thm-havel_hakimi.html" data-reveal-label="Reveal" data-close-label="Close" title="Theorem 9.1.35: Havel-Hakimi">Theorem 9.1.35</a>:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/thm-havel_hakimi.html" id="sec-9-1-DegreesIsomorphism-68-1-1-3">
+\begin{align*}
+(3,3,2,2,2,2,1,1) \text{ graphic }&amp;\Leftrightarrow (3-1,2-1,2-1,2,2,1,1) \text{ graphic }\\
+(2,2,2,1,1,1,1) \text{ graphic}&amp;\Leftrightarrow (2-1,2-1,1,1,1,1) \text{ graphic }\\
+(1,1,1,1,1,1) \text{ graphic }&amp;\Leftrightarrow \text{ true because }K_{2}\cup K_{2}\cup K_{2}.
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-68-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="sec-9-1-DegreesIsomorphism-68-1-2">Note that there are several graphs with degree sequence <span class="process-math">\((2,2,2,1,1,1,1)\text{,}\)</span> see Figure ??. We leave it as an exercise to the reader to show that these are the only graphs with degree sequence <span class="process-math">\((2,2,2,1,1,1,1)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-68-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="sec-9-1-DegreesIsomorphism-68-1-3">INSERT FIGURE 9.16<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-68-1-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="sec-9-1-DegreesIsomorphism-68-1-4">Based on the previous arguments, we deduce that <span class="process-math">\((3,3,2,2,2,2,1,1)\)</span> is graphic. See Figure ?? for one graph with this degree sequence. We leave it as an exercise for the reader to figure if there are other graphs with this degree sequence.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-68-1-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="sec-9-1-DegreesIsomorphism-68-1-5">INSERT FIGURE 9.17<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-68-1-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 9.1.38"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-68" title="Copy heading and permalink for Example 9.1.38" aria-label="Copy heading and permalink for Example 9.1.38">🔗</a></div>
+</article></details>
+<div class="para" id="sec-9-1-DegreesIsomorphism-69">In a 1991 article title <em class="emphasis">Why Your Friends Have More Friends Than You Do</em> in the American Journal of Sociology, Scott Feld argues that<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-69" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<blockquote class="blockquote" id="sec-9-1-DegreesIsomorphism-70">
+<div class="para" id="sec-9-1-DegreesIsomorphism-70-1">
+<em class="emphasis">the mean number of friends of friends is always greater than the mean number of friends of individuals</em>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-70-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Quotation"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-70" title="Copy heading and permalink for Quotation" aria-label="Copy heading and permalink for Quotation">🔗</a></div>
+</blockquote>
+<div class="para logical" id="sec-9-1-DegreesIsomorphism-71">
+<div class="para">Feld’s assertion can be stated using graph theory as follows. A friendship network can be represented by a graph <span class="process-math">\(G=(V,E)\text{,}\)</span> where <span class="process-math">\(V\)</span> is a finite set of people and <span class="process-math">\(x\)</span> and <span class="process-math">\(y\)</span> are adjacent if and only if they are friends. The number of friends of person <span class="process-math">\(x\)</span> equals the degree <span class="process-math">\(d(x)\)</span> of the vertex <span class="process-math">\(x\)</span> in <span class="process-math">\(G\text{.}\)</span> The mean number of friends of individuals above is the average degree</div>
+<div class="displaymath process-math" id="sec-9-1-DegreesIsomorphism-71-9">
+\begin{equation*}
+\frac{\sum_{x\in V}d(x)}{|V|}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-71" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="sec-9-1-DegreesIsomorphism-72">
+<div class="para">A given person <span class="process-math">\(x\)</span> has exactly <span class="process-math">\(d(x)\)</span> friends. Each friend <span class="process-math">\(y\)</span> of <span class="process-math">\(x\)</span> has exactly <span class="process-math">\(d(y)\)</span> friends. Therefore, the mean number <span class="process-math">\(m(x)\)</span> of friends of <span class="process-math">\(x\)</span>’s friends equals</div>
+<div class="displaymath process-math" id="sec-9-1-DegreesIsomorphism-72-8">
+\begin{equation*}
+m(x)=\frac{\sum_{y:y\sim x}d(y)}{d(x)}.
+\end{equation*}
+</div>
+<div class="para">Furthermore, the mean number of friends of friends equals</div>
+<div class="displaymath process-math" id="sec-9-1-DegreesIsomorphism-72-9">
+\begin{equation*}
+\frac{\sum_{x\in V}m(x)}{|V|}=\frac{\sum_{x\in V}\frac{\sum_{y:y\sim x}d(y)}{d(x)}}{|V|}.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-72" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para" id="sec-9-1-DegreesIsomorphism-73">Feld’s assertion is the following proposition.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-73" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="proposition theorem-like" id="prop-feld_avg_friends"><h2 class="heading">
+<span class="type">Proposition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">9.1.39</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2>
+<div class="para logical" id="prop-feld_avg_friends-1-1">
+<div class="para">If <span class="process-math">\(G=(V,E)\)</span> is a graph, then</div>
+<div class="displaymath process-math" id="eq-feld_ineq">
+\begin{equation}
+\frac{\sum_{x\in V}m(x)}{|V|}\geq \frac{\sum_{x\in V}d(x)}{|V|}.\tag{9.1.6}
+\end{equation}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#prop-feld_avg_friends-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proposition 9.1.39"><a tabindex="-1" href="#prop-feld_avg_friends" title="Copy heading and permalink for Proposition 9.1.39" aria-label="Copy heading and permalink for Proposition 9.1.39">🔗</a></div>
+</article>
+<div class="para" id="sec-9-1-DegreesIsomorphism-75">Before we give a proof of this result, let us consider some examples.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-75" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="sec-9-1-DegreesIsomorphism-76" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">9.1.40</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2></summary>
+<article class="example example-like knowl__content">
+<div class="para" id="sec-9-1-DegreesIsomorphism-76-1-1">The graph in the Figure ?? is one of the examples considered by Feld in his paper.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-76-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="sec-9-1-DegreesIsomorphism-76-1-2">INSERT FIGURE 9.18<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-76-1-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="sec-9-1-DegreesIsomorphism-76-1-3">In the table below, we compute the degree <span class="process-math">\(d(v_{j})\)</span> and the mean degrees <span class="process-math">\(m(v_{j})\)</span> of the neighbors of the vertices <span class="process-math">\(v_{j}\text{,}\)</span> for <span class="process-math">\(j\in [8]\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-76-1-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<blockquote class="blockquote" id="sec-9-1-DegreesIsomorphism-76-1-4">
+<div class="tabular-box natural-width"><table class="tabular">
+<tr>
+<td class="c m b1 r1 l1 t1 lines"><span class="process-math">\(x\)</span></td>
+<td class="c m b1 r1 l0 t1 lines"><span class="process-math">\(v_{1}\)</span></td>
+<td class="c m b1 r1 l0 t1 lines"><span class="process-math">\(v_{2}\)</span></td>
+<td class="c m b1 r1 l0 t1 lines"><span class="process-math">\(v_{3}\)</span></td>
+<td class="c m b1 r1 l0 t1 lines"><span class="process-math">\(v_{4}\)</span></td>
+<td class="c m b1 r1 l0 t1 lines"><span class="process-math">\(v_{5}\)</span></td>
+<td class="c m b1 r1 l0 t1 lines"><span class="process-math">\(v_{6}\)</span></td>
+<td class="c m b1 r1 l0 t1 lines"><span class="process-math">\(v_{7}\)</span></td>
+<td class="c m b1 r1 l0 t1 lines"><span class="process-math">\(v_{8}\)</span></td>
+</tr>
+<tr>
+<td class="c m b1 r1 l1 t0 lines"><span class="process-math">\(d(x)\)</span></td>
+<td class="c m b1 r1 l0 t0 lines">1</td>
+<td class="c m b1 r1 l0 t0 lines">4</td>
+<td class="c m b1 r1 l0 t0 lines">3</td>
+<td class="c m b1 r1 l0 t0 lines">2</td>
+<td class="c m b1 r1 l0 t0 lines">1</td>
+<td class="c m b1 r1 l0 t0 lines">4</td>
+<td class="c m b1 r1 l0 t0 lines">3</td>
+<td class="c m b1 r1 l0 t0 lines">2</td>
+</tr>
+<tr>
+<td class="c m b1 r1 l1 t0 lines"><span class="process-math">\(m(x)\)</span></td>
+<td class="c m b1 r1 l0 t0 lines">4</td>
+<td class="c m b1 r1 l0 t0 lines">2.75</td>
+<td class="c m b1 r1 l0 t0 lines">10/3</td>
+<td class="c m b1 r1 l0 t0 lines">2</td>
+<td class="c m b1 r1 l0 t0 lines">2</td>
+<td class="c m b1 r1 l0 t0 lines">3</td>
+<td class="c m b1 r1 l0 t0 lines">10/3</td>
+<td class="c m b1 r1 l0 t0 lines">3.5</td>
+</tr>
+</table></div>
+<div class="autopermalink" aria-hidden="true" data-description="Quotation"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-76-1-4" title="Copy heading and permalink for Quotation" aria-label="Copy heading and permalink for Quotation">🔗</a></div>
+</blockquote> 
+<div class="para" id="sec-9-1-DegreesIsomorphism-76-1-5">The values of the degrees from the second row of the table above can be seen easily from Figure ??.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-76-1-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="sec-9-1-DegreesIsomorphism-76-1-6">For the values of <span class="process-math">\(m(v_{j})\text{,}\)</span> <span class="process-math">\(j\in [8]\text{,}\)</span> in the last row of the table above, we have to do some computations.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-76-1-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="sec-9-1-DegreesIsomorphism-76-1-7">The vertex <span class="process-math">\(v_{1}\)</span> has exactly one neighbor <span class="process-math">\(v_{2}\)</span> which has degree <span class="process-math">\(4\text{.}\)</span> Hence, <span class="process-math">\(m(v_{1})=\frac{d(v_{2})}{1}=4\text{.}\)</span> Observe that <span class="process-math">\(d(v_{1})=1&lt;4=m(v_{1})\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-76-1-7" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para logical" id="sec-9-1-DegreesIsomorphism-76-1-8">
+<div class="para">The neighbors of <span class="process-math">\(v_{2}\)</span> are <span class="process-math">\(v_{1}, v_{3}, v_{6}, v_{7}\)</span> and their degrees are <span class="process-math">\(1,3,4,3\text{,}\)</span> respectively. Therefore,</div>
+<div class="displaymath process-math" id="sec-9-1-DegreesIsomorphism-76-1-8-4">
+\begin{equation*}
+m(v_{2})=\frac{d(v_{1})+d(v_{3})+d(v_{6})+d(v_{7})}{4}=\frac{1+4+3+3}{4}=\frac{11}{4}=2.75.
+\end{equation*}
+</div>
+<div class="para">Note that in this case <span class="process-math">\(d(v_{2})=4&gt;2.75=m(v_{2})\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-76-1-8" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para logical" id="sec-9-1-DegreesIsomorphism-76-1-9">
+<div class="para">Similarly, the neighbors of <span class="process-math">\(v_{7}\)</span> are <span class="process-math">\(v_{2}, v_{6},v_{8}\)</span> and their degrees are <span class="process-math">\(4,4,2\text{,}\)</span> respectively. Hence,</div>
+<div class="displaymath process-math" id="sec-9-1-DegreesIsomorphism-76-1-9-4">
+\begin{equation*}
+m(v_{7})=\frac{d(v_{2})+d(v_{6})+d(v_{8})}{3}=\frac{4+4+2}{3}=\frac{10}{3}.
+\end{equation*}
+</div>
+<div class="para">Also, <span class="process-math">\(d(v_{7})=3&lt;10/3=m(v_{2})\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-76-1-9" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para logical" id="sec-9-1-DegreesIsomorphism-76-1-10">
+<div class="para">For the graph in Figure ??, the average degree is the average of the first row in the table below:</div>
+<div class="displaymath process-math" id="sec-9-1-DegreesIsomorphism-76-1-10-1">
+\begin{align*}
+\frac{\sum_{j=1}^{8}d(v_{j})}{8}&amp;=\frac{1+4+3+2+1+4+3+2}{8}\\
+&amp;=\frac{20}{8}=2.5.
+\end{align*}
+</div>
+<div class="para">The average of the average degrees of the neighbors is the average of the second row in the table below:</div>
+<div class="displaymath process-math" id="sec-9-1-DegreesIsomorphism-76-1-10-2">
+\begin{align*}
+\frac{\sum_{j=1}^{8}m(v_{j})}{8}&amp;=\frac{4+\frac{11}{4}+\frac{10}{3}+2+2+3+\frac{10}{3}+\frac{7}{2}}{8}\\
+&amp;=\frac{287}{96}=2.9895.
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-76-1-10" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para" id="sec-9-1-DegreesIsomorphism-76-1-11">Therefore, the inequality <a href="sec-9-1-DegreesIsomorphism.html#eq-feld_ineq" class="xref" data-knowl="./knowl/xref/eq-feld_ineq.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 9.1.6">(9.1.6)</a> is true for this graph.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-76-1-11" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 9.1.40"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-76" title="Copy heading and permalink for Example 9.1.40" aria-label="Copy heading and permalink for Example 9.1.40">🔗</a></div>
+</article></details>
+<details id="exa-feld2" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">9.1.41</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2></summary>
+<article class="example example-like knowl__content">
+<div class="para" id="exa-feld2-1-1">Consider the graph in Figure ??. We write below the values of <span class="process-math">\(d(x)\)</span> and <span class="process-math">\(m(x)\)</span> for <span class="process-math">\(x\in V\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exa-feld2-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<blockquote class="blockquote" id="exa-feld2-1-2">
+<div class="tabular-box natural-width"><table class="tabular">
+<tr>
+<td class="c m b1 r1 l1 t1 lines"><span class="process-math">\(x\)</span></td>
+<td class="c m b1 r1 l0 t1 lines"><span class="process-math">\(x_{1}\)</span></td>
+<td class="c m b1 r1 l0 t1 lines"><span class="process-math">\(x_{2}\)</span></td>
+<td class="c m b1 r1 l0 t1 lines"><span class="process-math">\(x_{3}\)</span></td>
+<td class="c m b1 r1 l0 t1 lines"><span class="process-math">\(x_{4}\)</span></td>
+<td class="c m b1 r1 l0 t1 lines"><span class="process-math">\(x_{5}\)</span></td>
+</tr>
+<tr>
+<td class="c m b1 r1 l1 t0 lines"><span class="process-math">\(d(x)\)</span></td>
+<td class="c m b1 r1 l0 t0 lines"><span class="process-math">\(3\)</span></td>
+<td class="c m b1 r1 l0 t0 lines"><span class="process-math">\(3\)</span></td>
+<td class="c m b1 r1 l0 t0 lines"><span class="process-math">\(1\)</span></td>
+<td class="c m b1 r1 l0 t0 lines"><span class="process-math">\(3\)</span></td>
+<td class="c m b1 r1 l0 t0 lines"><span class="process-math">\(2\)</span></td>
+</tr>
+<tr>
+<td class="c m b1 r1 l1 t0 lines"><span class="process-math">\(m(x)\)</span></td>
+<td class="c m b1 r1 l0 t0 lines"><span class="process-math">\(7/3\)</span></td>
+<td class="c m b1 r1 l0 t0 lines"><span class="process-math">\(7/3\)</span></td>
+<td class="c m b1 r1 l0 t0 lines"><span class="process-math">\(3\)</span></td>
+<td class="c m b1 r1 l0 t0 lines"><span class="process-math">\(7/3\)</span></td>
+<td class="c m b1 r1 l0 t0 lines"><span class="process-math">\(3\)</span></td>
+</tr>
+</table></div>
+<div class="autopermalink" aria-hidden="true" data-description="Quotation"><a tabindex="-1" href="#exa-feld2-1-2" title="Copy heading and permalink for Quotation" aria-label="Copy heading and permalink for Quotation">🔗</a></div>
+</blockquote> 
+<div class="para logical" id="exa-feld2-1-3">
+<div class="para">In this situation, the average degree is</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-feld_ineq.html" id="exa-feld2-1-3-1">
+\begin{equation*}
+\frac{\sum_{x\in V}d(x)}{|V|}=\frac{d(x_{1})+d(x_{2})+d(x_{3})+d(x_{4})+d(x_{5})}{5}=\frac{12}{5}=2.4
+\end{equation*}
+</div>
+<div class="para">while the average of the values in the last row is</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-feld_ineq.html" id="exa-feld2-1-3-2">
+\begin{equation*}
+\frac{\sum_{x\in V}m(x)}{|V|}=\frac{m(x_{1})+m(x_{2})+m(x_{3})+m(x_{4})+m(x_{5})}{5}=\frac{16}{5}=3.2.
+\end{equation*}
+</div>
+<div class="para">Hence, inequality <a href="sec-9-1-DegreesIsomorphism.html#eq-feld_ineq" class="xref" data-knowl="./knowl/xref/eq-feld_ineq.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 9.1.6">(9.1.6)</a> is true for this graph as well.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exa-feld2-1-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para logical" id="exa-feld2-1-4">
+<div class="para">Before we proceed to the proof of <a href="sec-9-1-DegreesIsomorphism.html#eq-feld_ineq" class="xref" data-knowl="./knowl/xref/eq-feld_ineq.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 9.1.6">(9.1.6)</a>, we inspect the above expressions in more detail. First, we rewrite the sum of the degrees as in the proof of the Handshaking Lemma:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-feld_ineq.html" id="exa-feld2-1-4-2">
+\begin{align*}
+\sum_{x\in V}d(x)&amp;=\sum_{x\in V}\sum_{e\in E:x\in e}1=\sum_{e\in E}\sum_{x\in V:x\in e}1=\sum_{e\in E}2.
+\end{align*}
+</div>
+<div class="para">Also,</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-feld_ineq.html" id="exa-feld2-1-4-3">
+\begin{align*}
+\sum_{x\in V}m(x)&amp;=\sum_{x\in V}\frac{\sum_{y\in V:y\sim x}d(y)}{d(x)}\\
+&amp;=\frac{d(x_{2})+d(x_{3})+d(x_{4})}{d(x_{1})}+\frac{d(x_{1})+d(x_{3})+d(x_{4})}{d(x_{2})}+\frac{d(x_{2})}{d(x_{3})}\\
+&amp;+\frac{d(x_{1})+d(x_{2})+d(x_{5})}{d(x_{4})}+\frac{d(x_{1})+d(x_{4})}{d(x_{5})}\\
+&amp;=\left(\frac{d(x_{1})}{d(x_{2})}+\frac{d(x_{2})}{d(x_{1})}\right)+\left(\frac{d(x_{1})}{d(x_{3})}+\frac{d(x_{3})}{d(x_{1})}\right)+\left(\frac{d(x_{1})}{d(x_{4})}+\frac{d(x_{4})}{d(x_{1})}\right)\\
+&amp;+\left(\frac{d(x_{2})}{d(x_{3})}+\frac{d(x_{3})}{d(x_{2})}\right)+\left(\frac{d(x_{2})}{d(x_{4})}+\frac{d(x_{4})}{d(x_{2})}\right)+\left(\frac{d(x_{4})}{d(x_{5})}+\frac{d(x_{5})}{d(x_{4})}\right)\\
+&amp;=\sum_{e\in E, e=\{y,z\}}\left(\frac{d(y)}{d(z)}+\frac{d(z)}{d(y)}\right).
+\end{align*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exa-feld2-1-4" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para logical" id="exa-feld2-1-5">
+<div class="para">Note that for any positive numbers <span class="process-math">\(a\)</span> and <span class="process-math">\(b\text{,}\)</span> we have that</div>
+<div class="displaymath process-math" id="exa-feld2-1-5-3">
+\begin{equation*}
+\frac{a}{b}+\frac{b}{a}\geq 2.
+\end{equation*}
+</div>
+<div class="para">To see why this is true, let us calculate the difference between the left hand-side and the right hand-side above:</div>
+<div class="displaymath process-math" id="exa-feld2-1-5-4">
+\begin{align*}
+\frac{a}{b}+\frac{b}{a}-2&amp;=\frac{a^{2}+b^{2}}{ab}-2=\frac{a^{2}+b^{2}-2ab}{ab}\\
+&amp;=\frac{(a-b)^{2}}{ab}.
+\end{align*}
+</div>
+<div class="para">Because <span class="process-math">\(a\)</span> and <span class="process-math">\(b\)</span> are positive, <span class="process-math">\(ab\)</span> must be positive. As the square of every real number is non-negative, <span class="process-math">\((a-b)^{2}\geq 0\text{.}\)</span> Hence, <span class="process-math">\(\frac{(a-b)^{2}}{ab}\geq 0\)</span> and this proves that <span class="process-math">\(\frac{a}{b}+\frac{b}{a}\geq 2\text{.}\)</span>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exa-feld2-1-5" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div> 
+<div class="para logical" id="exa-feld2-1-6">
+<div class="para">Applying this inequality to all the pairs <span class="process-math">\(\{d(y),d(z)\}\)</span> of vertices <span class="process-math">\(y,z\in V\)</span> with <span class="process-math">\(y\)</span> and <span class="process-math">\(z\)</span> adjacent, we get that</div>
+<div class="displaymath process-math" id="exa-feld2-1-6-5">
+\begin{equation*}
+\frac{d(y)}{d(z)}+\frac{d(z)}{d(y)}\geq 2.
+\end{equation*}
+</div>
+<div class="para">Therefore,</div>
+<div class="displaymath process-math" id="exa-feld2-1-6-6">
+\begin{equation*}
+\sum_{y,z\in V: \{y,z\}\in E}\left(\frac{d(y)}{d(z)}+\frac{d(z)}{d(y)}\right)\geq \sum_{{y,z}\in E}2.
+\end{equation*}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#exa-feld2-1-6" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 9.1.41"><a tabindex="-1" href="#exa-feld2" title="Copy heading and permalink for Example 9.1.41" aria-label="Copy heading and permalink for Example 9.1.41">🔗</a></div>
+</article></details>
+<details id="sec-9-1-DegreesIsomorphism-78" class="example example-like born-hidden-knowl"><summary class="knowl__link"><h2 class="heading">
+<span class="type">Example</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">9.1.42</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2></summary>
+<article class="example example-like knowl__content">
+<div class="para" id="sec-9-1-DegreesIsomorphism-78-1-1">If <span class="process-math">\(G=(V,E)\)</span> is a <span class="process-math">\(k\)</span>-regular graph for some <span class="process-math">\(k\text{,}\)</span> then <span class="process-math">\(d(x)=m(x)=k\)</span> for any vertex <span class="process-math">\(x\text{.}\)</span> Therefore, <a href="sec-9-1-DegreesIsomorphism.html#eq-feld_ineq" class="xref" data-knowl="./knowl/xref/eq-feld_ineq.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 9.1.6">(9.1.6)</a> holds with equality in this case.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-78-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Example 9.1.42"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-78" title="Copy heading and permalink for Example 9.1.42" aria-label="Copy heading and permalink for Example 9.1.42">🔗</a></div>
+</article></details>
+<div class="para" id="sec-9-1-DegreesIsomorphism-79">These examples are useful in trying to understand <a href="sec-9-1-DegreesIsomorphism.html#eq-feld_ineq" class="xref" data-knowl="./knowl/xref/eq-feld_ineq.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 9.1.6">(9.1.6)</a>, but they are not sufficient to prove Proposition <a href="sec-9-1-DegreesIsomorphism.html#prop-feld_avg_friends" class="xref" data-knowl="./knowl/xref/prop-feld_avg_friends.html" data-reveal-label="Reveal" data-close-label="Close" title="Proposition 9.1.39">Proposition 9.1.39</a>. We give a general proof below that is similar to the argument in Example <a href="sec-9-1-DegreesIsomorphism.html#exa-feld2" class="xref" data-knowl="./knowl/xref/exa-feld2.html" data-reveal-label="Reveal" data-close-label="Close" title="Example 9.1.41">Example 9.1.41</a>.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-79" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<details id="sec-9-1-DegreesIsomorphism-80" class="hiddenproof born-hidden-knowl"><summary class="knowl__link"><h2 class="heading"><span class="title">Prop. Proposition 9.1.39.</span></h2></summary>
+<article class="hiddenproof knowl__content">
+<div class="para logical" id="sec-9-1-DegreesIsomorphism-80-2">
+<div class="para">Let <span class="process-math">\(G=(V,E)\)</span> be a graph. The inequality <a href="sec-9-1-DegreesIsomorphism.html#eq-feld_ineq" class="xref" data-knowl="./knowl/xref/eq-feld_ineq.html" data-reveal-label="Reveal" data-close-label="Close" title="Equation 9.1.6">(9.1.6)</a> is equivalent to the inequality below:</div>
+<div class="displaymath process-math" data-contains-math-knowls="./knowl/xref/eq-feld_ineq.html" id="sec-9-1-DegreesIsomorphism-80-2-3">
+\begin{equation}
+\sum_{x\in V}m(x)\geq \sum_{x\in V}d(x).\tag{9.1.7}
+\end{equation}
+</div>
+<div class="para">From the previous examples, we know that it is not true that <span class="process-math">\(m(x)\geq d(x)\)</span> for any vertex <span class="process-math">\(x\)</span> so we have to try another way.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-80-2" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="para logical" id="sec-9-1-DegreesIsomorphism-80-3">
+<div class="para">It is useful to <em class="emphasis">unpack</em> and understand <span class="process-math">\(\sum_{x\in V}m(x)\)</span> as follows:</div>
+<div class="displaymath process-math" id="sec-9-1-DegreesIsomorphism-80-3-3">
+\begin{align*}
+\sum_{x\in V}m(x)&amp;=\sum_{x\in V}\frac{\sum_{y:y\sim x}d(y)}{d(x)}=\sum_{x\in V}\sum_{y:y\sim x}\frac{d(y)}{d(x)}\\
+&amp;=\sum_{x\in V}\sum_{e\in E:e=\{x,y\}}\frac{d(y)}{d(x)}\\
+&amp;=\sum_{e\in E: e=\{x,y\}}\left(\frac{d(x)}{d(y)}+\frac{d(y)}{d(x)}\right).
+\end{align*}
+</div>
+<div class="para">As before, for any edge <span class="process-math">\(\{x,y\}\text{,}\)</span> <span class="process-math">\(\frac{d(x)}{d(y)}+\frac{d(y)}{d(x)}\geq 2\text{.}\)</span> Hence,</div>
+<div class="displaymath process-math" id="sec-9-1-DegreesIsomorphism-80-3-6">
+\begin{equation*}
+\sum_{e\in E: e=\{x,y\}}\left(\frac{d(x)}{d(y)}+\frac{d(y)}{d(x)}\right)\geq \sum_{e\in E: e=\{x,y\}}2=\sum_{x\in V}d(x).
+\end{equation*}
+</div>
+<div class="para">Thus,</div>
+<div class="displaymath process-math" id="sec-9-1-DegreesIsomorphism-80-3-7">
+\begin{equation*}
+\sum_{x\in V}m(x)=\sum_{e\in E: e=\{x,y\}}\left(\frac{d(x)}{d(y)}+\frac{d(y)}{d(x)}\right)\geq \sum_{x\in V}d(x),
+\end{equation*}
+</div>
+<div class="para">as claimed.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-80-3" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proof 9.1.6: Prop. Proposition 9.1.39"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-80" title="Copy heading and permalink for Proof 9.1.6: Prop. Proposition 9.1.39" aria-label="Copy heading and permalink for Proof 9.1.6: Prop. Proposition 9.1.39">🔗</a></div>
+</article></details>
+<div class="para logical" id="sec-9-1-DegreesIsomorphism-81">
+<div class="para">The information about the graph/network <span class="process-math">\(G\)</span> in Figure ?? and Figure ?? can be written in an equivalent form in a <span class="process-math">\(2\)</span>-dimensional array or matrix <span class="process-math">\(A\text{,}\)</span> where</div>
+<ol class="decimal" id="sec-9-1-DegreesIsomorphism-81-4">
+<li id="sec-9-1-DegreesIsomorphism-81-4-1">
+<div class="para" id="sec-9-1-DegreesIsomorphism-81-4-1-1">the rows and columns of <span class="process-math">\(A\)</span> correspond to the vertices/nodes <span class="process-math">\(x_{1}, x_{2},\ldots, x_{8}\text{,}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-81-4-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 1"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-81-4-1" title="Copy heading and permalink for Item 1" aria-label="Copy heading and permalink for Item 1">🔗</a></div>
+</li>
+<li id="sec-9-1-DegreesIsomorphism-81-4-2">
+<div class="para logical" id="sec-9-1-DegreesIsomorphism-81-4-2-1">
+<div class="para">in the row <span class="process-math">\(x_{i}\)</span> and column <span class="process-math">\(x_{j}\text{,}\)</span> we have that</div>
+<div class="displaymath process-math" id="sec-9-1-DegreesIsomorphism-81-4-2-1-3">
+\begin{equation}
+A(x_{i},x_{j})=\begin{cases}1&amp;\text{ if }x_{i} \sim x_{j},\\ 0&amp;\text{ otherwise.}\end{cases}\tag{9.1.8}
+\end{equation}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-81-4-2-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Item 2"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-81-4-2" title="Copy heading and permalink for Item 2" aria-label="Copy heading and permalink for Item 2">🔗</a></div>
+</li>
+</ol>
+<div class="para">Therefore,</div>
+<div class="displaymath process-math" id="sec-9-1-DegreesIsomorphism-81-5">
+\begin{equation}
+A= \begin{bmatrix}0 &amp; 1 &amp; 1 &amp; 0 &amp; 0 &amp; 1 &amp; 0 &amp; 0\\ 1 &amp; 0 &amp; 1 &amp; 1 &amp; 0 &amp; 0 &amp; 0 &amp; 0\\ 1 &amp; 1 &amp; 0 &amp; 1 &amp; 0 &amp; 1 &amp; 0 &amp; 0\\ 0 &amp; 1 &amp; 1 &amp; 0 &amp; 0 &amp; 1 &amp; 0 &amp; 0\\ 0 &amp; 0 &amp; 0 &amp; 0 &amp; 0 &amp; 1 &amp; 1 &amp; 0\\ 1 &amp; 0 &amp; 1 &amp; 1 &amp; 1 &amp; 0 &amp; 1 &amp; 0\\ 0 &amp; 0 &amp; 0 &amp; 0 &amp; 1 &amp; 1 &amp; 0 &amp; 0\\ 0 &amp; 0 &amp; 0 &amp; 1 &amp; 0 &amp; 0 &amp; 0 &amp; 0\end{bmatrix}\tag{9.1.9}
+\end{equation}
+</div>
+<div class="para">For students familiar with linear algebra, the two-dimensional array above is an example of a symmetric matrix.</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-81" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="definition definition-like" id="sec-9-1-DegreesIsomorphism-82"><h2 class="heading">
+<span class="type">Definition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">9.1.43</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2>
+<div class="para logical" id="sec-9-1-DegreesIsomorphism-82-1-1">
+<div class="para">Let <span class="process-math">\(G=(V,E)\)</span> be a graph. The adjacency matrix <span class="process-math">\(A=A(G)\)</span> of <span class="process-math">\(G\)</span> is the square matrix whose rows and columns correspond to the set of vertices <span class="process-math">\(V\)</span> and where for any <span class="process-math">\(x,y\in V\text{,}\)</span> the <span class="process-math">\((x,y)\)</span>-th entry <span class="process-math">\(A(x,y)\)</span> of <span class="process-math">\(A\)</span> is defined as</div>
+<div class="displaymath process-math" id="sec-9-1-DegreesIsomorphism-82-1-1-9">
+\begin{equation}
+A(x,y)=\begin{cases}1 &amp; \text{ if } x\sim y,\\ 0 &amp; \text{ otherwise.}\end{cases}\tag{9.1.10}
+\end{equation}
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-82-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Definition 9.1.43"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-82" title="Copy heading and permalink for Definition 9.1.43" aria-label="Copy heading and permalink for Definition 9.1.43">🔗</a></div>
+</article>
+<div class="para" id="sec-9-1-DegreesIsomorphism-83">For the readers familiar with linear algebra, the following result shows a close connection between the powers of the adjacency matrix and the numbers of certain walks in a graph.<div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-83" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<article class="proposition theorem-like" id="sec-9-1-DegreesIsomorphism-84"><h2 class="heading">
+<span class="type">Proposition</span><span class="space heading-divison-mark heading-divison-mark__space"> </span><span class="codenumber">9.1.44</span><span class="period heading-divison-mark heading-divison-mark__period">.</span>
+</h2>
+<div class="para" id="sec-9-1-DegreesIsomorphism-84-1-1">Let <span class="process-math">\(G=(V,E)\)</span> be a graph. If <span class="process-math">\(\ell\)</span> is a natural number, then for any vertices <span class="process-math">\(x,y\in V\text{,}\)</span> the number of walks of length <span class="process-math">\(\ell\)</span> between <span class="process-math">\(x\)</span> and <span class="process-math">\(y\)</span> equals <span class="process-math">\(A^{\ell}(x,y)\text{.}\)</span><div class="autopermalink" aria-hidden="true" data-description="Paragraph"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-84-1-1" title="Copy heading and permalink for Paragraph" aria-label="Copy heading and permalink for Paragraph">🔗</a></div>
+</div>
+<div class="autopermalink" aria-hidden="true" data-description="Proposition 9.1.44"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism-84" title="Copy heading and permalink for Proposition 9.1.44" aria-label="Copy heading and permalink for Proposition 9.1.44">🔗</a></div>
+</article><div class="autopermalink" aria-hidden="true" data-description="Section 9.1: Degrees, Isomorphism"><a tabindex="-1" href="#sec-9-1-DegreesIsomorphism" title="Copy heading and permalink for Section 9.1: Degrees, Isomorphism" aria-label="Copy heading and permalink for Section 9.1: Degrees, Isomorphism">🔗</a></div>
 </section>
 </div>
 <div id="ptx-content-footer" class="ptx-content-footer">
